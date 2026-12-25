@@ -1,0 +1,35 @@
+| Metric | Laurus Labs Ltd (45955) |
+|---|---|
+| RS Score | 96.67 |
+| RS Score Change 1M | 8.83 |
+| RS Score Change 3M | 7.50 |
+| RS Score Change 1W | 4.67 |
+| RS Score Change 6M | 12.50 |
+| Close Price | 2,916.00 |
+| Price To Earnings | 117.49 |
+| Forensic Score | 6.40 |
+| Returns 1M | 23.0% |
+| Returns 3M | 43.9% |
+| Returns 6M | 100.5% |
+| Returns 1Y | 168.8% |
+| 52WH Distance | 0.5% |
+| SMA 50D | 2,436.96 |
+| SMA 200D | 1,738.53 |
+| SMA 30W | 1,995.81 |
+| Industry Returns 3M | 13.9% |
+| Nifty 500 Returns 1M | -0.3% |
+| Nifty 500 Returns 3M | 4.9% |
+| Nifty 500 Returns 6M | 2.3% |
+| Nifty 500 Returns 1Y | -0.8% |
+| Market Capitalization (₹ Cr) | 157,555 |
+| ROCE | 22.5% |
+| OPM | 30.4% |
+| Debt To Equity | 0.41 |
+| 52WH | 2,931.30 |
+| 52WL | 917.95 |
+| Book Value | 112.17 |
+| Dividend Yield | 0.1% |
+| Price To Book Value | 26.00 |
+| ROE | 22.0% |
+
+_Unknown metric(s) skipped: 'Free Float Market Capitalization' (similar: Market Capitalization, Free Cash Flow 1 Year Back, Free Cash Flow)._

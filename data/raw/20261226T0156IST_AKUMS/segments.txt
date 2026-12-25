@@ -1,0 +1,33 @@
+## Akums Drugs & Pharmaceuticals Ltd — Consolidated annual segment results
+
+### Segment Revenue (₹ Cr)
+
+| Segment | FY24 | FY25 | FY26 |
+|---|---|---|---|
+| CDMO | 3,620 | 3,440 | 3,710 |
+| Domestic Branded Formulations | 398 | 434 | 446 |
+| API | 278 | 277 | 231 |
+| International Branded Formulations | 125 | 143 | 143 |
+| Trade Generics | 177 | 118 | 100 |
+| **Total** | 4,598 | 4,411 | 4,632 |
+
+### Segment PBIT (₹ Cr)
+
+| Segment | FY24 | FY25 | FY26 |
+|---|---|---|---|
+| CDMO | 389 | 332 | 329 |
+| Domestic Branded Formulations | 66.7 | 74.6 | 87.2 |
+| API | -73.7 | -75.7 | -57.7 |
+| International Branded Formulations | 21.9 | 25.8 | 34.2 |
+| Trade Generics | -36.0 | -30.6 | -11.4 |
+| **Total** | 368 | 326 | 381 |
+
+### Segment PBIT Margin
+
+| Segment | FY24 | FY25 | FY26 |
+|---|---|---|---|
+| CDMO | 10.7% | 9.7% | 8.9% |
+| Domestic Branded Formulations | 16.8% | 17.2% | 19.6% |
+| API | -26.4% | -27.3% | -24.9% |
+| International Branded Formulations | 17.5% | 18.1% | 23.9% |
+| Trade Generics | -20.4% | -26.0% | -11.4% |

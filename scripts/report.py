@@ -13,15 +13,15 @@ from validate_data import validate
 IST = timezone(timedelta(hours=5, minutes=30))
 
 
-def save_pair(folder, name, html, data):
-    if not re.fullmatch('[a-z0-9_]+', name):
+def save_pair(folder, name, html, data, *, data_suffix=False):
+    if not re.fullmatch(r'[A-Za-z0-9_&.-]+' if data_suffix else '[a-z0-9_]+', name):
         raise ValueError('Use lowercase letters, digits and underscores')
     payload = json.dumps(data, ensure_ascii=False, allow_nan=False, indent=2)
     folder.mkdir(parents=True, exist_ok=True)
     version = 1
     while True:
         stem = name if version == 1 else f'{name}_v{version}'
-        paths = [folder/(stem+ext) for ext in ('.html','.json')]
+        paths = [folder/(stem+ext) for ext in ('.html','_data.json' if data_suffix else '.json')]
         if not any(p.exists() for p in paths):
             break
         version += 1
@@ -50,7 +50,7 @@ def scan(args):
     if args.change is not None:
         filters['delta'] = args.change
     def eligible(s):
-        return all(s[k] is not None and s[k]>=v for k,v in
+        return all(v is None or (s[k] is not None and s[k]>=v) for k,v in
                    [('d1' if k=='delta' else k,v) for k,v in filters.items()])
     matches = sum(map(eligible,stocks))
     histories = sum(bool(s.get('lines')) for s in stocks)
@@ -60,7 +60,7 @@ def scan(args):
              direction=1 if args.asc else -1,matches=matches),title='Sector RS scan',
              coverage=f"{len(stocks)} companies · {matches} opening matches · "+' / '.join(industries),
              sources='StockScan screens, ratios and industry strength',
-             parameters=f"Cap ≥ ₹{args.cap:g} crore · RS ≥ {args.rs:g}"+
+             parameters=f"Cap ≥ ₹{args.cap:g} crore · "+('No minimum RS' if args.rs is None else f'RS ≥ {args.rs:g}')+
              (f" · Δ RS 1M ≥ {args.change:g}" if args.change is not None else '')+
              f" · {args.sort} {'ascending' if args.asc else 'descending'}",
              methodology='StockScan RS changes are points. Relative 3M uses the ratio of stock and Nifty 500 gross returns. Stage estimates use 30-week slope and price structure. Industry screens can exceed strength membership. Latest ratio dates are inferred from the batch.')
@@ -124,6 +124,8 @@ def main():
     s.add_argument('industries',nargs='+')
     s.add_argument('--cap',type=float,default=1000)
     s.add_argument('--rs',type=float,default=70)
+    s.add_argument('--no-min-rs',dest='rs',action='store_const',const=None)
+    s.add_argument('--data-suffix',action='store_true')
     s.add_argument('--change',type=float)
     s.add_argument('--sort',choices=['rs','cap','d1','d3','close','pe','gap','r3','r6','rel3','forensic'],default='rs')
     s.add_argument('--asc',action='store_true')
@@ -137,7 +139,7 @@ def main():
     d = scan(args) if args.mode=='scan' else read(args.input)
     html = render(d,now)
     print(d['day'],d['coverage'])
-    for p in save_pair(ROOT/'reports'/now.date().isoformat(),args.name,html,d):
+    for p in save_pair(ROOT/'reports'/now.date().isoformat(),args.name,html,d,data_suffix=getattr(args,'data_suffix',False)):
         print(p)
 
 

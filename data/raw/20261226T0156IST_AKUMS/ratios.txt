@@ -1,0 +1,35 @@
+| Metric | Akums Drugs & Pharmaceuticals Ltd (34484) |
+|---|---|
+| RS Score | 95.33 |
+| RS Score Change 1M | 77.50 |
+| RS Score Change 3M | 3.33 |
+| RS Score Change 1W | 6.00 |
+| RS Score Change 6M | -2.50 |
+| Close Price | 960.80 |
+| Price To Earnings | 40.44 |
+| Forensic Score | 5.70 |
+| Returns 1M | 33.1% |
+| Returns 3M | 17.5% |
+| Returns 6M | 56.6% |
+| Returns 1Y | 115.3% |
+| 52WH Distance | 0.7% |
+| SMA 50D | 788.23 |
+| SMA 200D | 670.37 |
+| SMA 30W | 736.89 |
+| Industry Returns 3M | 3.4% |
+| Nifty 500 Returns 1M | -0.3% |
+| Nifty 500 Returns 3M | 4.9% |
+| Nifty 500 Returns 6M | 2.3% |
+| Nifty 500 Returns 1Y | -0.8% |
+| Market Capitalization (₹ Cr) | 15,122 |
+| ROCE | 17.3% |
+| OPM | 13.8% |
+| Debt To Equity | 0.01 |
+| 52WH | 967.95 |
+| 52WL | 409.30 |
+| Book Value | 222.61 |
+| Dividend Yield | 0.3% |
+| Price To Book Value | 4.32 |
+| ROE | 10.4% |
+
+_Unknown metric(s) skipped: 'Free Float Market Capitalization' (similar: Market Capitalization, Free Cash Flow 1 Year Back, Free Cash Flow)._

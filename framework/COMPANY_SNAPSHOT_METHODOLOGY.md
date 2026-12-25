@@ -1,0 +1,11 @@
+# Company snapshots
+
+Use the [RS methodology](RS_METHODOLOGY.md) for definitions. This view displays proprietary StockScan scores and score changes directly. A stock/index price ratio supplies a separate line, rebased to 100 at the first visible close on every pan or zoom. Use aligned Nifty 500 trading dates for 21, 63, 126 and 252 session relative returns. Leave a window unavailable when an index session lacks a stock close. The line is omitted across unmatched displayed bars. Header returns and high distance come from StockScan and can use different calendar endpoints.
+
+Zerodha supplies daily candles and the header close. StockScan supplies the sidebar close and financial metrics. Flag differences over ₹0.01. Undated latest ratios are associated with the verified session, without claiming an independent timestamp. Verify any adjusted series before use. A close change above 25% in absolute terms prompts review. This cannot detect every corporate action. No event markers are inferred.
+
+ISO weeks use first open, maximum high, minimum low, final close and summed shares, labelled by the final trading date. The last week can be partial. EMA N starts with the first N-bar mean then updates by 2/(N+1) of the difference between new close and previous EMA. EMA 9, EMA 21 and the 20-bar volume mean use the selected timeframe. SMA 30W averages 30 weekly closes. Daily bars use the current day as the provisional weekly close, avoiding future data. No values before warm-up. Max includes available warm-up history.
+
+Use one reporting basis. Align by fiscal year and quarter number, excluding TTM from annual columns. Δ is 100 × (current / prior − 1), using one or four fiscal quarters earlier. Display N/A for missing pairs, negative bases, revenue or PAT bases ≤₹1 crore and EPS bases ≤₹0.10. These display thresholds are judgment calls. Rounded source values can cause small growth differences. Green and red indicate growth direction. Provider operating profit, margin and FCF are retained. Annual summary ROCE and ROE are matched by fiscal label and borrowings. Monthly ratio snapshots are unsuitable substitutes for fiscal-year values.
+
+The bundled TradingView Lightweight Charts 4.2.3 standalone build, LICENSE and NOTICE are under templates/vendor. The renderer embeds them in every report.

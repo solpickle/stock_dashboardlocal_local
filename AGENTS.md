@@ -10,7 +10,11 @@ Run on demand in Codex. Start with the requested file under prompts/ and the nam
 4. Save original public response text under a unique data/raw/YYYYMMDDTHHMMSSIST-KEY.txt prefix. Reuse verified same-session data with attribution. Normalize, check totals, dates, duplicates, units and missingness. Read framework/RS_METHODOLOGY.md. Use scripts/calculate_rs.py, calculate_stage.py and validate_data.py as applicable. Python cannot call the agent connectors.
 5. Render via scripts/report.py as below. It embeds all assets and saves exclusive HTML/JSON pairs under reports/YYYY-MM-DD, adding _v2 etc. Keep prior outputs. Check metadata and open locally. Return absolute paths, actual coverage, as-of, limitations and evidence used.
 
-## Scan input for 02 and 03
+## Report 02 · Company snapshot
+
+For a single-company snapshot follow prompts/02_COMPANY_SNAPSHOT.md and framework/COMPANY_SNAPSHOT_METHODOLOGY.md. Use scripts/company_snapshot.py with templates/company_snapshot.html and the bundled vendor library. Save uppercase symbol HTML and _data.json together. Verify the LAURUSLABS acceptance file with python tests/snapshot_browser.py reports/2026-12-26/company_snapshot_LAURUSLABS.html. Identify prompts by the full filename because the existing sector RS scan also uses the 02 prefix.
+
+## Scan input for sector RS and emerging leaders
 
 - Save StockScan getSectorStrength as groups, ensuring all requested industries appear. For each exact industry use screenStocks with industries=[name], no filters and limit 100 as screen0, screen1, etc. Pair each with getSectorStrength(name, limit=100) as members0, members1, etc. Include only requested industries in this batch. If truncated, reconcile disjoint complete results before publication. Never silently sample.
 - Request getRatios in batches of up to 20 unique company keys as ratio0, ratio20, etc. Use FIELDS in scripts/normalize_data.py, removing the unit suffix on Market Capitalization. Check provider dates and header IDs. Label undated latest metrics.

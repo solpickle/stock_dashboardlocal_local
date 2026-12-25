@@ -1,0 +1,79 @@
+## Laurus Labs Ltd — Consolidated annual financials (₹ Cr)
+
+### Profit & Loss
+
+| ₹ Cr | FY22 | FY23 | FY24 | FY25 | FY26 | TTM |
+|---|---|---|---|---|---|---|
+| Revenue | 4,936 | 6,041 | 5,041 | 5,554 | 6,813 | 7,823 |
+| Revenue Growth % | 2.5% | 22.4% | -16.6% | 10.2% | 22.7% | 23.0% |
+| Expenses | 3,513 | 4,448 | 4,263 | 4,499 | 5,035 | 5,442 |
+| Employee Cost | 502 | 581 | 640 | 720 | 895 | 990 |
+| Material Cost | 2,194 | 2,774 | 2,432 | 2,478 | 2,695 | 2,967 |
+| Manufacturing Cost | 555 | 775 | 845 | 832 | 978 | — |
+| GPM % | 44.3% | 41.2% | 35.0% | 40.4% | 46.1% | — |
+| Operating Profit | 1,422 | 1,592 | 778 | 1,055 | 1,778 | 2,381 |
+| Operating Profit Growth % | -8.3% | 11.9% | -51.2% | 35.7% | 68.5% | 59.7% |
+| OPM % | 28.8% | 26.4% | 15.4% | 19.0% | 26.1% | 30.4% |
+| Other Income | 15.3 | 6.00 | 26.3 | 75.1 | 55.0 | 39.8 |
+| Interest Expense | 102 | 165 | 183 | 216 | 171 | 166 |
+| Depreciation | 251 | 324 | 385 | 430 | 480 | 494 |
+| PBT | 1,084 | 1,109 | 236 | 484 | 1,182 | 1,761 |
+| Tax | 251 | 312 | 68.2 | 130 | 292 | 427 |
+| Tax % | 23.2% | 28.2% | 28.8% | 26.8% | 24.7% | 24.3% |
+| PAT | 832 | 797 | 168 | 354 | 890 | 1,334 |
+| PAT Growth % | -15.4% | -4.3% | -78.9% | 110.7% | 151.1% | 96.3% |
+| NPM % | 16.9% | 13.2% | 3.3% | 6.4% | 13.1% | 17.1% |
+| EPS (₹) | 15.42 | 14.69 | 2.98 | 6.65 | 16.47 | 24.82 |
+| EPS Growth % | -16.0% | -4.7% | -79.7% | 123.2% | 147.7% | 95.7% |
+
+### Balance Sheet
+
+| ₹ Cr | FY22 | FY23 | FY24 | FY25 | FY26 |
+|---|---|---|---|---|---|
+| Equity Capital | 107 | 108 | 108 | 108 | 108 |
+| Reserves | 3,244 | 3,930 | 4,003 | 4,365 | 5,192 |
+| Current Liabilities | 2,681 | 2,432 | 3,112 | 3,540 | 3,635 |
+| Short Term Borrowings | 1,136 | 1,211 | 1,709 | 2,048 | 1,786 |
+| Lease Liabilities (current) | 5.00 | 5.68 | 8.19 | 8.46 | 9.50 |
+| Trade Payables | 876 | 711 | 1,051 | 958 | 1,252 |
+| Non Current Liabilities | 928 | 1,179 | 1,159 | 1,193 | 1,444 |
+| Long Term Borrowings | 596 | 761 | 798 | 646 | 611 |
+| Lease Liabilities (non-current) | 39.6 | 37.4 | 62.2 | 62.2 | 111 |
+| Other Non Current Liabilities | 664 | 505 | 344 | 525 | 588 |
+| Total Liabilities | 6,968 | 7,660 | 8,387 | 9,336 | 10,511 |
+| Total Borrowings | 1,777 | 2,015 | 2,577 | 2,764 | 2,518 |
+| Total Lease Liabilities | 44.6 | 43.1 | 70.3 | 70.7 | 121 |
+| Current Assets | 3,345 | 3,462 | 3,835 | 4,332 | 4,829 |
+| Inventories | 1,760 | 1,685 | 1,845 | 1,937 | 2,342 |
+| Trade Receivables | 1,354 | 1,580 | 1,663 | 2,007 | 2,155 |
+| Cash Equivalents | 75.9 | 48.5 | 142 | 144 | 114 |
+| Other Current Assets | 154 | 148 | 185 | 244 | 218 |
+| Non Current Assets | 3,623 | 4,199 | 4,552 | 5,003 | 5,682 |
+| Property Plant and Equipment | 2,257 | 3,016 | 3,446 | 3,668 | 3,873 |
+| Right of Use Assets | 138 | 133 | 178 | 189 | 233 |
+| CWIP | 813 | 551 | 423 | 458 | 773 |
+| Total Assets | 6,968 | 7,660 | 8,387 | 9,336 | 10,511 |
+| Fixed Assets | 2,652 | 3,409 | 3,890 | 4,123 | 4,371 |
+
+### Cash Flow
+
+| ₹ Cr | FY22 | FY23 | FY24 | FY25 | FY26 |
+|---|---|---|---|---|---|
+| Operating Cash Flow | 911 | 994 | 666 | 602 | 1,624 |
+| Profit Before Tax | 1,084 | 1,109 | 236 | 484 | 1,182 |
+| Tax Paid | -182 | -285 | -105 | -138 | -294 |
+| Working Capital Changes | -342 | -315 | -29.0 | -375 | 25.1 |
+| Investing Cash Flow | -914 | -996 | -822 | -682 | -1,089 |
+| Fixed Assets Purchased | -877 | -990 | -678 | -641 | -1,070 |
+| Fixed Assets Sold | 0.12 | 2.67 | 2.30 | 99.9 | 6.81 |
+| Investments Purchased | 0 | 0 | 0 | 0 | -26.7 |
+| Interest Received | 1.72 | 4.56 | 5.61 | 6.15 | 6.57 |
+| Financing Cash Flow | 30.3 | -26.6 | 250 | 39.3 | -525 |
+| Interest Paid | -85.0 | -140 | -174 | -209 | -171 |
+| Dividends Paid | -85.9 | -107 | -86.2 | -43.1 | -86.3 |
+| Net Cash Flow | 27.0 | -28.8 | 93.1 | -40.8 | 10.1 |
+| Free Cash Flow | 34.4 | 6.41 | -10.3 | 60.5 | 560 |
+| CFO To PAT % | 109.5% | 124.8% | 395.8% | 169.8% | 182.4% |
+| CFO To EBITDA % | 64.0% | 62.4% | 85.6% | 57.0% | 91.3% |
+
+Excel financial model (10Y statements, ratios, peers) available on the company page: https://www.stockscans.in/company/NSE:LAURUSLABS

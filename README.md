@@ -4,6 +4,16 @@ Ask Codex to execute a Markdown prompt. Each run produces a standalone HTML rese
 
 [Open the five-industry RS scan](reports/2026-12-26/sector_rs_scan.html) · [Normalized data](reports/2026-12-26/sector_rs_scan.json)
 
+## Report 02 · Company snapshot
+
+[Open Laurus Labs](reports/2026-12-26/company_snapshot_LAURUSLABS.html) · [Normalized JSON](reports/2026-12-26/company_snapshot_LAURUSLABS_data.json) · [Methodology](framework/COMPANY_SNAPSHOT_METHODOLOGY.md)
+
+Execute prompts/02_COMPANY_SNAPSHOT.md for LAURUSLABS.
+
+Supply a company name or exchange symbol, research date, chart period, daily or weekly timeframe and number of quarters. Defaults are today in India, three years, weekly candles and eight quarters. Hover to read OHLCV, drag to pan and scroll to zoom. Switch growth comparisons with YoY and QoQ. The report contains all chart code and data.
+
+To render the archived batch again, run `python scripts/company_snapshot.py data/raw/20261226T0148IST_LAURUSLABS --date 2026-12-26`. New research requires the prompt to retrieve current sources.
+
 ## Examples
 
 - Execute prompts/01_SECTOR_RADAR.md.

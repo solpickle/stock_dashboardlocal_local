@@ -1,0 +1,9 @@
+## Company candidates for "LAURUSLABS" (5 matches)
+
+| companyKey | Name | ticker | Score | Sector | Industry | Mcap (₹cr) | SearchCnt |
+|---|---|---|---|---|---|---|---|
+| 45955 | Laurus Labs Ltd | LAURUSLABS | 1 | Pharmaceuticals | Pharma CRAMS | 157555.04 | 6260 |
+| 4899 | Auro Laboratories Ltd | AUROLAB | 0.4 | Pharmaceuticals | Pharma Bulk Drugs | 153.60 | 5 |
+| 677 | Lyka Labs Ltd | LYKALABS | 0.33333334 | Pharmaceuticals | Pharma Formulations | 270.10 | 14 |
+| 77096 | Pine Labs Ltd | PINELABS | 0.3125 | E Commerce and App based Aggregator | E Commerce Platform Utility | 18239.53 | 1787 |
+| 3617 | Ipca Laboratories Ltd | IPCALAB | 0.3125 | Pharmaceuticals | Pharma Formulations | 45473.94 | 503 |

@@ -1,0 +1,1 @@
+0 hits. (no annual segment data for Laurus Labs Ltd. Single-segment companies do not report segments. Management often gives division revenue and margins on earnings calls: try getConcallSummary with numQuarters=3, or searchDocuments with the division names.)

@@ -30,7 +30,7 @@ function save(){
 const fmt = x => x==null?'—':typeof x==='number'?x.toLocaleString('en-IN',{maximumFractionDigits:2}):esc(x)
 const pct = /^(r\d+|rel\d+|peer|gap|roce|opm)$/
 function cell(k,v){
- if(v==null) return '<span class="muted">—</span>'
+ if(v==null) return '<span class="muted">'+(data.report?.filters.rs===null?'N/A':'—')+'</span>'
  if(k==='strength') return '<b>'+fmt(v)+'</b><meter min="0" max="100" value="'+v+'"></meter>'
  if(k==='stage') return ['','1 · Basing','2 · Advancing','3 · Topping','4 · Declining'][v]
  const signed=/^(since|d[136w]|r\d+|rel\d+|peer)$/.test(k)

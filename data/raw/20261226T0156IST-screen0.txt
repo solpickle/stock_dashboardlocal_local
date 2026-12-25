@@ -1,0 +1,27 @@
+## Stock screen
+
+**21 stocks match**.
+
+| companyKey | Name | Industry | Market Capitalization | Price To Earnings | Returns 1Y | Link |
+|---|---|---|---|---|---|---|
+| 21188 | Divis Laboratories Ltd | Pharma CRAMS | 343224.33 | 102.02 | 99.01 | https://www.stockscans.in/company/NSE:DIVISLAB |
+| 45955 | Laurus Labs Ltd | Pharma CRAMS | 157555.04 | 117.49 | 168.81 | https://www.stockscans.in/company/NSE:LAURUSLABS |
+| 33976 | Anthem Biosciences Ltd | Pharma CRAMS | 60199.41 | 97.91 | 59.93 | https://www.stockscans.in/company/NSE:ANTHEM |
+| 68121 | Sai Life Sciences Ltd | Pharma CRAMS | 47843.42 | 126.51 | 149.87 | https://www.stockscans.in/company/NSE:SAILIFE |
+| 73056 | Acutaas Chemicals Ltd | Pharma CRAMS | 37169.49 | 84.64 | 174.60 | https://www.stockscans.in/company/NSE:ACUTAAS |
+| 76066 | Piramal Pharma Ltd | Pharma CRAMS | 36107.49 | — | 52.96 | https://www.stockscans.in/company/NSE:PPLPHARMA |
+| 3800 | Neuland Laboratories Ltd | Pharma CRAMS | 30374.76 | 67.12 | 56.93 | https://www.stockscans.in/company/NSE:NEULANDLAB |
+| 25767 | Syngene International Ltd | Pharma CRAMS | 18068.23 | 96.67 | -31.45 | https://www.stockscans.in/company/NSE:SYNGENE |
+| 89433 | OneSource Specialty Pharma Ltd | Pharma CRAMS | 15197.77 | — | -23.08 | https://www.stockscans.in/company/NSE:ONESOURCE |
+| 77761 | Blue Jet Healthcare Ltd | Pharma CRAMS | 9142.96 | 30.19 | -10.30 | https://www.stockscans.in/company/NSE:BLUEJET |
+| 74713 | Innova Captab Ltd | Pharma CRAMS | 5508.76 | 33.04 | 34.65 | https://www.stockscans.in/company/NSE:INNOVACAP |
+| 4401 | Hikal Ltd | Pharma CRAMS | 2905.46 | — | -1.05 | https://www.stockscans.in/company/NSE:HIKAL |
+| 36133 | Windlas Biotech Ltd | Pharma CRAMS | 1911.88 | 29.24 | 14.70 | https://www.stockscans.in/company/NSE:WINDLAS |
+| 67697 | Dishman Carbogen Amcis Ltd | Pharma CRAMS | 1639.48 | — | -58.96 | https://www.stockscans.in/company/NSE:DCAL |
+| 94000 | Accretion Pharmaceuticals Ltd | Pharma CRAMS | 273.51 | 20.85 | 179.60 | https://www.stockscans.in/company/NSE:ACCPL |
+| 78648 | Sotac Pharmaceuticals Ltd | Pharma CRAMS | 142.55 | 16.50 | -0.42 | https://www.stockscans.in/company/NSE:SOTAC |
+| 94348 | Curis Lifesciences Ltd | Pharma CRAMS | 121.47 | 16.49 | 28.42 | https://www.stockscans.in/company/NSE:CURIS |
+| 3697 | Krebs Biochemicals & Industries Ltd | Pharma CRAMS | 119.83 | — | -20.06 | https://www.stockscans.in/company/NSE:KREBSBIO |
+| 7690 | Concord Drugs Ltd | Pharma CRAMS | 100.08 | 32.88 | -9.98 | https://www.stockscans.in/company/BSE:CONCORD |
+| 78871 | Vilin Bio Med Ltd | Pharma CRAMS | 65.80 | 21.47 | 113.09 | https://www.stockscans.in/company/NSE:VILINBIO |
+| 93585 | Onyx Biotec Ltd | Pharma CRAMS | 60.11 | 36.83 | 6.94 | https://www.stockscans.in/company/NSE:ONYX |

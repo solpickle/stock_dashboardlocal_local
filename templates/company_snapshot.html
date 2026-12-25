@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MarketRadar · Company snapshot</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1018;color:#e1e8f4;font:13px/1.5 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header,.row,.switch,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{background:#111a27;padding:12px 2vw;border-bottom:1px solid #273345}header strong{font-size:19px;letter-spacing:-.5px}
+header strong span,.up,a{color:#50dbbd}.down{color:#ff818b}small,.note,footer,.label,header{color:#96aac4}small{font-size:12px}header strong{color:#fff}header small{margin-left:auto}
+main{padding:18px 2vw;max-width:1900px;margin:auto}h1,h2,p{margin:0}h1{font-size:24px;letter-spacing:-.6px}h2{font-size:15px;font-weight:600}p{margin-top:8px;line-height:1.65}
+#ticker{font-weight:600;color:#95c6ff;background:#1a304a;padding:3px 8px;border-radius:4px}
+#close{margin-left:auto;font-size:25px;font-weight:600}.metrics{display:grid;grid-template-columns:repeat(7,1fr);margin:15px 0;gap:10px}.metrics div{border-left:2px solid #273953;padding-left:12px}.metrics b{font-size:17px;display:block}
+.layout{display:grid;grid-template-columns:minmax(0,2.8fr) minmax(280px,1fr);gap:14px}
+section{min-width:0}article{background:#111a27;border:1px solid #283447;border-radius:8px;padding:14px;margin-bottom:14px}
+nav,.row{justify-content:space-between}.switch{gap:3px}button{font:inherit;background:transparent;border:1px solid transparent;color:#b8c7db;padding:4px 9px;cursor:pointer;border-radius:5px}button:hover{background:#233447}button.active{background:#203c55;color:#9fd5ff;border-color:#315678}
+#quote,#legend{display:flex;flex-wrap:wrap;gap:5px 14px;font-size:12px;min-height:21px}#quote{margin-top:12px}#chart{height:clamp(320px,42vh,510px);margin-top:5px}#relative{width:100%;height:88px;display:block}
+.line{border-top:1px solid #29384c;padding-top:10px;margin-top:10px}.note,footer{font-size:12px}.strip{display:flex;gap:8px 18px;flex-wrap:wrap}.strip b{margin-left:4px}
+.scroll{overflow:auto;margin-top:10px}table{width:100%;white-space:nowrap;border-collapse:collapse;text-align:right}td,th{padding:6px 9px;border-bottom:1px solid #243144}th{color:#a5b7cf;font-weight:500;font-size:12px}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:#111a27}
+td.up{background:#11322f}td.down{background:#38232e}.ratio{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #253144;padding:8px 0}.ratio span{color:#a7bad1}
+aside h2{margin-bottom:8px}aside h3{font-size:12px;color:#93afca;margin:14px 0 0;text-transform:uppercase;letter-spacing:.7px}footer{padding-bottom:22px}summary{cursor:pointer}pre{white-space:pre-wrap}
+@media(max-width:1000px){.layout{grid-template-columns:100%}.metrics{grid-template-columns:repeat(4,1fr)}}@media(max-width:600px){.metrics{grid-template-columns:repeat(2,1fr)}article{padding:9px}header small{margin:0}button{padding:4px 6px}#close{margin-left:0}}
+</style></head>
+<body><header><strong>Market<span>Radar</span></strong> / Company snapshot <small id="dates"></small></header>
+<main><div class="row"><div><div class="row" style="justify-content:flex-start"><h1></h1><span id="ticker"></span></div><span class="label" id="classify"></span></div><div id="close"></div></div>
+<div class="metrics" id="summary"></div>
+<div class="layout"><section>
+<article><nav><div id="frame" class="switch"></div><div id="range" class="switch"></div><div class="switch" id="scale"></div></nav>
+<div id="quote"></div><div id="legend"></div><div id="chart"></div>
+<div class="row note"><span id="window"></span><span>Scroll to zoom · Drag to pan · Hover for OHLCV</span></div>
+<div class="line row"><h2>Relative strength <small> / Nifty 500</small></h2><b id="endpoint"></b></div>
+<svg id="relative" role="img" aria-label="Stock divided by Nifty 500, rebased at first visible session"></svg>
+<div id="performance" class="strip"></div><div id="scores" class="strip line"></div></article>
+<article><div class="row"><h2>Quarterly earnings</h2><div id="growth" class="switch"></div></div><div class="scroll" id="quarters"></div>
+<p class="note" id="basis"></p></article>
+<article><h2>Annual financial quality</h2><div id="annual" class="scroll"></div><p class="note">₹ crore unless marked · Debt uses total borrowings · FCF as supplied by StockScan</p></article>
+</section><aside><article id="about"><h2>About the company</h2></article>
+<article><h2>Key ratios</h2><div id="ratios"></div></article>
+<article><h2>Coverage & limitations</h2><div id="coverage"></div></article></aside></div>
+<footer>Sources · <a id="source">StockScan</a> for company data, financials and proprietary scores · Zerodha for daily stock and Nifty 500 candles · Charts by <a href="https://www.tradingview.com/">TradingView</a>
+<p>EMA 9 and 21 use the chosen bars. SMA 30W uses weekly closes including the developing week. Volume average uses 20 bars. The comparison line starts at 100 on the first visible aligned close. Fixed relative returns use 21, 63, 126 and 252 sessions to the market date. StockScan returns may use different dates.</p>
+<details><summary>Lightweight Charts™ license and attribution</summary><pre>@@LICENSE@@</pre></details></footer></main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>@@LIB@@</script>
+<script>
+const $=id=>document.getElementById(id),d=JSON.parse($('data').textContent),m=d.metrics
+const fmt=(v,unit='')=>v==null?'N/A':v.toLocaleString('en-IN',{maximumFractionDigits:2})+unit
+const color=v=>v>0?'up':v<0?'down':''
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;')
+document.title=d.symbol+' · MarketRadar · '+d.day
+document.querySelector('h1').textContent=d.name
+$('ticker').textContent=d.exchange+' · '+d.symbol
+$('classify').textContent=d.sector+' / '+d.industry
+$('dates').textContent='Research '+d.execution.slice(0,10)+' IST    /    Market data '+d.day
+$('close').textContent='₹'+fmt(d.daily.at(-1).close)
+if(/^https:\/\//.test(d.source))$('source').href=d.source
+function stats(id,rows){
+ $(id).innerHTML=rows.map(([label,v,unit,signed])=>'<div><span class="label">'+label+'</span> <b class="'+(signed?color(v):'')+'">'+fmt(v,unit)+'</b></div>').join('')
+}
+stats('summary',[['Market cap · ₹ cr',m.cap],['StockScan RS',m.rs],['RS Δ 1M',m.d1,' pts',1],['Return 3M',m.r3,'%',1],['Return 6M',m.r6,'%',1],['Return 1Y',m.r12,'%',1],['Below 52W high',m.gap,'%']])
+stats('performance',Object.entries(d.relative).map(([p,v])=>['vs index '+p,v,'%',1]))
+stats('scores',[['StockScan RS',m.rs],...['dw','d1','d3','d6'].map((k,i)=>['Δ '+['1W','1M','3M','6M'][i],m[k],' pts',1])])
+for(const [label,value] of [['',d.about],['Products & businesses',d.products],['End markets',d.markets],['Revenue mix',d.mix]]){
+ if(label)$('about').appendChild(document.createElement('h3')).textContent=label
+ $('about').appendChild(document.createElement('p')).textContent=value||'N/A'
+}
+for(const [label,k,u] of [['Market cap · ₹ cr','cap'],['Free float · ₹ cr','Free Float Market Capitalization'],['Close · ₹','close'],['52W high · ₹','52WH'],['52W low · ₹','52WL'],['P/E','pe','×'],['Book value · ₹','Book Value'],['P/B','Price To Book Value','×'],['Dividend yield','Dividend Yield','%'],['ROCE','roce','%'],['ROE','ROE','%'],['Debt / equity','debt','×'],['Forensic score','forensic']]){
+ $('ratios').innerHTML+='<div class="ratio"><span>'+label+'</span><b>'+fmt(m[k],u)+'</b></div>'
+}
+for(const s of [d.daily.length+' sessions from '+d.daily[0].time+' · '+d.weekly.length+' weekly bars. Cutoff '+d.cutoff+'.',
+ 'StockScan latest metrics are aligned by close where possible. Adjustment status is unconfirmed. Splits and bonuses can distort returns.',
+ 'N/A indicates missing or non-comparable data. No proprietary RS history is inferred.',...(d.notes||[]),...d.warnings]) $('coverage').appendChild(document.createElement('p')).textContent=s
+function buttons(id,options,chosen,action){
+ $(id).replaceChildren()
+ for(const v of options){
+  const b=document.createElement('button')
+  b.textContent=v;b.classList.toggle('active',chosen===v)
+  b.onclick=()=>{buttons(id,options,v,action);action(v)}
+  $(id).append(b)
+ }
+}
+function financial(id,entries,fields,mode){
+ let html='<table><thead><tr><th>'+d.basis+'</th>'+entries.map(([p])=>'<th>'+safe(p)+'</th>').join('')+'</tr></thead><tbody>'
+ for(const [label,k,pct] of fields){
+  const change=k===null
+  html+='<tr><td>'+label+(change?' '+mode:'')+'</td>'+entries.map(([,r])=>{
+   const v=change?r[mode][pct]:r[k]
+   return '<td class="'+(change?color(v):'')+'">'+fmt(v,change||pct?'%':'')+'</td>'
+  }).join('')+'</tr>'
+ }
+ $(id).innerHTML=html+'</tbody></table>'
+}
+function earnings(mode){
+ financial('quarters',Object.entries(d.quarters).slice(-d.count),[['Revenue','Revenue'],['Revenue Δ',null,'Revenue'],['Operating profit','Operating Profit'],['OPM','OPM %',1],['PAT','PAT'],['PAT Δ',null,'PAT'],['EPS · ₹','EPS (₹)'],['EPS Δ',null,'EPS (₹)']],mode)
+}
+buttons('growth',['YoY','QoQ'],'YoY',earnings);earnings('YoY')
+$('basis').textContent=d.basis+' · ₹ crore except EPS and percentages. Δ calculated from rounded figures. Bases ≤ ₹1 crore or ₹0.10 EPS are excluded.'
+financial('annual',Object.entries(d.annual),[['Revenue','Revenue'],['OPM','OPM %',1],['PAT','PAT'],['ROCE','ROCE',1],['ROE','ROE',1],['Operating cash flow','Operating Cash Flow'],['Free cash flow','Free Cash Flow'],['Debt','Total Borrowings']])
+const L=LightweightCharts
+const chart=L.createChart($('chart'),{autoSize:true,layout:{background:{color:'#111a27'},textColor:'#97aec7'},grid:{vertLines:{color:'#1a2637'},horzLines:{color:'#202e40'}},rightPriceScale:{scaleMargins:{top:.06,bottom:.25}},timeScale:{fixLeftEdge:true,fixRightEdge:true,minBarSpacing:.12},crosshair:{mode:L.CrosshairMode.Normal}})
+const up='#37c5a3',down='#ef707d'
+const price=chart.addCandlestickSeries({priceFormat:{type:'custom',minMove:.01,formatter:x=>x>0?x.toFixed(2):''},upColor:up,downColor:down,wickUpColor:up,wickDownColor:down,borderVisible:false})
+const vol=chart.addHistogramSeries({priceScaleId:'vol',priceFormat:{type:'volume'},lastValueVisible:false,priceLineVisible:false})
+vol.priceScale().applyOptions({scaleMargins:{top:.8,bottom:0}})
+const palette={ema9:'#f6bd62',ema21:'#69b1ff',sma30:'#c5a0ff',vma:'#a4bdca'}
+const lines=Object.fromEntries(Object.entries(palette).map(([k,color])=>[k,chart.addLineSeries({color,priceScaleId:k==='vma'?'vol':'right',lineWidth:1,lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false})]))
+let frame=d.frame,span=d.years+'Y',bars=[],byTime=new Map()
+const axis=chart.timeScale()
+function quote(b){
+ $('quote').innerHTML='<b>'+b.time+'</b>'+['open','high','low','close','volume'].map(k=>'<span>'+k[0].toUpperCase()+' '+fmt(b[k])+'</span>').join('')
+ $('legend').innerHTML=Object.keys(palette).map((k,i)=>'<span style="color:'+palette[k]+'">'+['EMA 9','EMA 21','SMA 30W','Vol MA 20'][i]+' '+fmt(b[k])+'</span>').join('')
+}
+function relativeLine(){
+ const r=axis.getVisibleRange()
+ if(!r)return
+ const pts=bars.filter(b=>b.time>=r.from&&b.time<=r.to)
+ if(!pts.length)return
+ $('window').textContent=pts[0].time+' → '+pts.at(-1).time+' · '+pts.length+' bars'
+ const svg=$('relative')
+ if(pts.some(b=>!b.benchmark)){svg.replaceChildren();$('endpoint').textContent='N/A';return}
+ const base=pts[0].close/pts[0].benchmark
+ const vals=pts.map(b=>100*b.close/b.benchmark/base)
+ const low=Math.min(...vals),high=Math.max(...vals)
+ const y=v=>high===low?44:76-64*(v-low)/(high-low)
+ const z=vals.at(-1)
+ $('endpoint').textContent='100 → '+fmt(z)
+ $('endpoint').className=color(z-100)
+ const path=pts.map((b,i)=>axis.timeToCoordinate(b.time)+','+y(vals[i])).join(' ')
+ svg.innerHTML='<path d="M0 '+y(100)+' h'+axis.width()+'" stroke="#52718e" stroke-dasharray="4 4"/><polyline points="'+path+'" stroke="#5ed9cf" fill="none" stroke-width="1.8"/>'
+}
+function range(v){
+ span=v
+ const end=new Date(d.day+'T00:00:00Z')
+ const day=end.getUTCDate();end.setUTCDate(1)
+ end.setUTCMonth(end.getUTCMonth()-(parseInt(v)||0)*(v.endsWith('Y')?12:1))
+ end.setUTCDate(Math.min(day,new Date(Date.UTC(end.getUTCFullYear(),end.getUTCMonth()+1,0)).getUTCDate()))
+ const from=v==='Max'?bars[0].time:end.toISOString().slice(0,10)
+ axis.setVisibleLogicalRange({from:Math.max(0,bars.findIndex(b=>b.time>=from)),to:bars.length-1})
+ requestAnimationFrame(relativeLine)
+}
+function loadFrame(v){
+ frame=v.toLowerCase();bars=d[frame];byTime=new Map(bars.map(b=>[b.time,b]))
+ price.setData(bars.map(({time,open,high,low,close})=>({time,open,high,low,close})))
+ vol.setData(bars.map(b=>({time:b.time,value:b.volume,color:(b.close>=b.open?up:down)+'88'})))
+ for(const [k,s] of Object.entries(lines))s.setData(bars.map(b=>b[k]==null?{time:b.time}:{time:b.time,value:b[k]}))
+ quote(bars.at(-1));range(span)
+}
+buttons('frame',['Daily','Weekly'],frame==='daily'?'Daily':'Weekly',loadFrame)
+buttons('range',[...new Set(['3M','6M','1Y','3Y',span,'Max'])],span,range)
+buttons('scale',['Linear','Log'],'Linear',v=>chart.priceScale('right').applyOptions({mode:v==='Log'?L.PriceScaleMode.Logarithmic:L.PriceScaleMode.Normal}))
+chart.subscribeCrosshairMove(p=>quote(byTime.get(p.time)||bars.at(-1)))
+axis.subscribeVisibleLogicalRangeChange(relativeLine)
+axis.subscribeSizeChange(relativeLine)
+loadFrame(frame)
+</script></body></html>

@@ -1,0 +1,5 @@
+## Company candidates for "AKUMS" (1 matches)
+
+| companyKey | Name | ticker | Score | Sector | Industry | Mcap (₹cr) | SearchCnt |
+|---|---|---|---|---|---|---|---|
+| 34484 | Akums Drugs & Pharmaceuticals Ltd | AKUMS | 1 | Pharmaceuticals | Pharma Formulations | 15122.41 | 3616 |

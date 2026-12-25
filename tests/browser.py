@@ -21,7 +21,7 @@ if(localStorage.getItem('expected')){
 }else{
 check($('#asof').textContent.includes(data.day)&&$('#meta').textContent.includes(stocks.length+' companies'),'coverage')
 if(data.report){
- check(tab===1&&rows.length===data.report.matches&&rows.every(s=>s.rs>=70&&s.cap>=1000),'report opening')
+ check(tab===1&&rows.length===data.report.matches&&rows.every(s=>(defaults.rs==null||s.rs>=defaults.rs)&&s.cap>=defaults.cap),'report opening')
  check(rows.every((s,i)=>!i||s.rs<=rows[i-1].rs),'opening order')
  openTab(0)
 }
@@ -29,7 +29,7 @@ const selected=rows[0]
 $('[data-group]').click()
 check(rows.length===selected.covered && rows.every(s=>s.industry===selected.industry),'industry')
 $('#reset').click()
-check(rows.length && rows.every(s=>s.rs>=70&&s.cap>=1000),'defaults')
+check(rows.length && rows.every(s=>(defaults.rs==null||s.rs>=defaults.rs)&&s.cap>=defaults.cap),'defaults')
 $('#clear').click()
 $('#sector').value=selected.sector
 $('#sector').dispatchEvent(new Event('input',{bubbles:true}))
@@ -52,7 +52,7 @@ function filter(id,value,expected){
  check(target.length===rows.length&&rows.every(expected),'filter '+id)
 }
 filter('q','akuMs',s=>s.symbol==='AKUMS')
-filter('industry','Bearings',s=>s.industry==='Bearings')
+filter('industry',selected.industry,s=>s.industry===selected.industry)
 filter('theme',stocks.find(s=>s.industry==='Pharma CRAMS').themes[0],s=>s.industry==='Pharma CRAMS')
 filter('stage','U',s=>s.stage==null)
 for(const n of [1,2,3,4]) filter('stage',String(n),s=>s.stage===n)
@@ -65,7 +65,7 @@ filter('pe',50,s=>s.pe!=null&&s.pe<=50)
 filter('forensic',5,s=>s.forensic>=5)
 filter('gap',10,s=>s.gap!=null&&s.gap<=10)
 $('#clear').click()
-check([...document.querySelectorAll('tbody tr')].some((tr,i)=>rows[i].pe==null&&tr.cells[fields.indexOf('pe')+1].textContent==='—'),'missing')
+check([...document.querySelectorAll('tbody tr')].some((tr,i)=>rows[i].pe==null&&tr.cells[fields.indexOf('pe')+1].textContent===(data.report?.filters.rs===null?'N/A':'—')),'missing')
 for(const k of fields.filter(k=>stocks.some(s=>typeof s[k]==='number'))){
  const first=key===k?-dir:-1
  for(const direction of [first,-first]){
