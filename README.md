@@ -12,7 +12,7 @@ Ask Codex to execute a Markdown prompt. Each run produces a standalone HTML rese
 - Execute prompts/04_COMPANY_DEEP_DIVE.md for AKUMS.
 - Compare the latest Pharma report against the previous Pharma report.
 
-The deep dive requires the original Cheetah Investment Playbook V3. Supply it as framework/CHEETAH_INVESTMENT_PLAYBOOK_V3.md. The other prompts work independently.
+The deep dive uses the [Indian Equity Research Playbook — Version 3](framework/CHEETAH_INVESTMENT_PLAYBOOK_V3.md). Specify the cutoff date, investment horizon and investor style (Cheetah, Compounder or Conservative) to tailor the research.
 
 ## Reading reports
 

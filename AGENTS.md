@@ -19,7 +19,7 @@ Run on demand in Codex. Start with the requested file under prompts/ and the nam
 
 ## Research input for 01, 03 and 04
 
-Normalize the evidence into a unique UTF-8 input JSON under data/raw. Include day (ISO market date), title, coverage, parameters, sources, warnings and methodology as plain strings. Include sections as a list of objects with heading, analysis, columns (string array) and rows (arrays matching column count, numeric values or null where appropriate). Include source references and periods. Validate each table against preserved evidence. Run `python scripts/report.py research INPUT.json --name sector_radar` with the correct prompt name. Use templates/research.html. For 04 require the user's original framework/CHEETAH_INVESTMENT_PLAYBOOK_V3.md before any research. Never reconstruct it.
+Normalize the evidence into a unique UTF-8 input JSON under data/raw. Include day (ISO market date), title, coverage, parameters, sources, warnings and methodology as plain strings. Include sections as a list of objects with heading, analysis, columns (string array) and rows (arrays matching column count, numeric values or null where appropriate). Include source references and periods. Validate each table against preserved evidence. Run `python scripts/report.py research INPUT.json --name sector_radar` with the correct prompt name. Use templates/research.html. For 04 read the user-supplied Indian Equity Research Playbook — Version 3 in framework/CHEETAH_INVESTMENT_PLAYBOOK_V3.md before research. Follow all six steps, the four lenses and required outputs A–H. If missing, request the original.
 
 ## Maintenance
 
