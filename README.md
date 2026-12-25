@@ -4,7 +4,15 @@ Ask Codex to execute a Markdown prompt. Each run produces a standalone HTML rese
 
 [Open the five-industry RS scan](reports/2026-12-26/sector_rs_scan.html) · [Normalized data](reports/2026-12-26/sector_rs_scan.json)
 
+## Report 01 · Sector-wise RS scanner
+
+[Open the pharma acceptance scan](reports/2026-12-26/pharma_rs_scan.html) · [Normalized JSON](reports/2026-12-26/pharma_rs_scan_data.json) · [Validation](reports/2026-12-26/pharma_rs_scan_validation.md)
+
+Execute prompts/01_SECTOR_RS_SCAN.md for Pharma CRAMS, Pharma Formulations and Pharma API with a minimum market cap of ₹1,000 crore and no minimum RS.
+
 ## Report 02 · Company snapshot
+
+[Open the AKUMS acceptance snapshot](reports/2026-12-26/02_company_snapshot_AKUMS.html) · [Normalized JSON](reports/2026-12-26/02_company_snapshot_AKUMS_data.json)
 
 [Open Laurus Labs](reports/2026-12-26/company_snapshot_LAURUSLABS.html) · [Normalized JSON](reports/2026-12-26/company_snapshot_LAURUSLABS_data.json) · [Methodology](framework/COMPANY_SNAPSHOT_METHODOLOGY.md)
 

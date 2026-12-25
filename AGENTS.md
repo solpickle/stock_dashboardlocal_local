@@ -12,7 +12,7 @@ Run on demand in Codex. Start with the requested file under prompts/ and the nam
 
 ## Report 02 · Company snapshot
 
-For a single-company snapshot follow prompts/02_COMPANY_SNAPSHOT.md and framework/COMPANY_SNAPSHOT_METHODOLOGY.md. Use scripts/company_snapshot.py with templates/company_snapshot.html and the bundled vendor library. Save uppercase symbol HTML and _data.json together. Verify the LAURUSLABS acceptance file with python tests/snapshot_browser.py reports/2026-12-26/company_snapshot_LAURUSLABS.html. Identify prompts by the full filename because the existing sector RS scan also uses the 02 prefix.
+For a single-company snapshot follow prompts/02_COMPANY_SNAPSHOT.md and framework/COMPANY_SNAPSHOT_METHODOLOGY.md. Use scripts/company_snapshot.py with templates/company_snapshot.html and the bundled vendor library. Save uppercase symbol HTML and _data.json together. Verify the LAURUSLABS acceptance file with python tests/snapshot_browser.py reports/2026-12-26/company_snapshot_LAURUSLABS.html. Use prompts/01_SECTOR_RS_SCAN.md as the Report 01 entry point. It forwards to the existing sector RS scan procedure.
 
 ## Scan input for sector RS and emerging leaders
 
