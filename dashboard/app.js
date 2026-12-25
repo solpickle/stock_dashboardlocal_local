@@ -7,7 +7,7 @@ const views = ['High RS leaders','Fastest RS improvers','Emerging leaders','Near
 const rules = [
  [s=>s.rs>=c.leader,'RS ≥ '+c.leader],
  [s=>s.d1>0,'Positive 1M change, largest first'],
- [s=>s.rs>=c.emerging && s.d1>=c.change,'RS ≥ '+c.emerging+' and 1M change ≥ '+c.change],
+ [s=>s.rs>=c.emerging && s.d1!=null && s.d1>=c.change,'RS ≥ '+c.emerging+' and 1M change ≥ '+c.change],
  [s=>s.rs>=c.near && s.gap!=null && s.gap<=c.gap,'RS ≥ '+c.near+' and within '+c.gap+'% of high'],
  [s=>s.rs!=null && s.d1!=null && s.rs-s.d1>=c.former && s.d1<=c.drop,'Previous RS ≥ '+c.former+' and change ≤ '+c.drop]]
 const radar = {rank:'Rank',industry:'Industry',strength:'Strength',d1:'Δ 1M',count:'Members',out:'Outperforming',acc:'Accumulating',con:'Consolidating',under:'Underperforming',covered:'Scanned'}
@@ -58,7 +58,7 @@ function openTab(i){
  $('#page').innerHTML=(i===1?filters():i===2?'<div class="views">'+views.map((v,j)=>'<button data-view="'+j+'" class="'+(j===view?'active':'')+'">'+v+'</button>').join('')+'</div>':'')+
  '<div class="bar"><h2>'+['Industry strength','Scanner results',views[view],'Research watchlist'][i]+'</h2><span id="count"></span>'+
  (i?'<details><summary>Columns</summary><aside>'+Object.keys(cols).slice(1).map(k=>'<label><input type="checkbox" data-col="'+k+'" '+(hidden.includes(k)?'':'checked')+'>'+cols[k]+'</label>').join('')+'</aside></details>':'')+
- '<button id="csv">Export CSV ↓</button></div><p>'+['Ranks and breadth cover the StockScan universe. Select an industry to scan its sampled companies.','Select a ticker for history and benchmark comparisons.',rules[view][1]+' · All sampled companies','Saved in this browser · Select a star to remove'][i]+'</p><div class="grid"></div>'
+ '<button id="csv">Export CSV ↓</button></div><p>'+['Ranks and breadth cover the StockScan universe. Select an industry to scan its listed companies.','Select a ticker for history and benchmark comparisons.',rules[view][1]+' · All screened companies','Saved in this browser · Select a star to remove'][i]+'</p><div class="grid"></div>'
  draw()
 }
 function draw(){
@@ -79,7 +79,7 @@ function detail(s){
  $('article').innerHTML='<h2>'+esc(s.name)+'</h2><p>'+esc(s.exchange+':'+s.symbol+' · '+s.industry)+'</p>'+
  '<table><tr><th>Date</th><th>RS</th><th>Close</th><th>vs Nifty 500 3M %</th><th>vs peers 3M %</th></tr>'+
  history.reverse().map(r=>'<tr>'+r.map(x=>'<td>'+fmt(x)+'</td>').join('')+'</tr>').join('')+'</table>'+
- (s.lines?'<h3>Relative strength line · Nifty 500 = benchmark</h3><select id="period"><option value="21">1M</option><option selected value="63">3M</option><option value="126">6M</option><option value="252">12M</option></select><div id="plot"></div><p>Zerodha close ₹'+fmt(s.kiteClose)+' · SMA 200D ₹'+fmt(s.kite200)+' · Volume / 20D avg '+fmt(s.volumeRatio)+'</p>':'<p>No daily candles in this sample.</p>')+
+ (s.lines?'<h3>Relative strength line · Nifty 500 = benchmark</h3><select id="period"><option value="21">1M</option><option selected value="63">3M</option><option value="126">6M</option><option value="252">12M</option></select><div id="plot"></div><p>Zerodha close ₹'+fmt(s.kiteClose)+' · SMA 200D ₹'+fmt(s.kite200)+' · Volume / 20D avg '+fmt(s.volumeRatio)+'</p>':'<p>No daily candles for this company.</p>')+
  '<p>Weinstein estimate · '+(s.stage?cell('stage',s.stage):'Unclassified')+'</p><a target="_blank" rel="noopener" href="https://www.stockscans.in/company/'+encodeURIComponent(s.exchange)+':'+encodeURIComponent(s.symbol)+'">StockScan company report ↗</a>'
  if(s.lines){
   const plot=()=>{
@@ -125,7 +125,6 @@ document.onclick=({target:t})=>{
 $('#asof').textContent=data.kind+'  ·  '+data.day
 $('#meta').innerHTML='<b>'+stocks.length+'</b> companies <b>'+groups.length+'</b> industries <b>'+stocks.filter(s=>s.rs>=c.leader).length+'</b> RS ≥ '+c.leader+' <b>'+stocks.filter(s=>s.d1>0).length+'</b> improving 1M <span id="storage"></span>'
 $('#info').innerHTML='<details open><summary>Coverage & missing values</summary><p>'+Object.entries(data.missing).map(([k,n])=>(cols[k]||k)+' '+n).join(' · ')+'</p></details>'+
- '<p>StockScan · Top market caps in selected industries. Zerodha · '+stocks.filter(s=>s.lines).length+' stocks with daily candles. Nifty 500 through '+fmt(data.benchmarkDate)+'. Eligible histories '+data.universe+'. Adjustment status unverified. Stage — means insufficient or ambiguous evidence.</p>'+
+ '<p>StockScan · All screen matches. Members shows the strength universe. Zerodha · '+stocks.filter(s=>s.lines).length+' stocks with daily candles. Nifty 500 through '+fmt(data.benchmarkDate)+'. Eligible histories '+data.universe+'. Adjustment status unverified. Stage — means insufficient or ambiguous evidence.</p>'+
  '<p>'+esc(data.issues.join(' '))+'</p><p>Refreshed '+esc(data.refresh)+' · Research screens only · <a href="../METHODOLOGY.md">Methodology</a></p>'
 save();openTab(0)
-

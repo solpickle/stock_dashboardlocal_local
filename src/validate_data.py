@@ -7,6 +7,8 @@ def validate(d):
     stocks = d['stocks']
     if not stocks or len({s['id'] for s in stocks}) != len(stocks):
         raise ValueError('Empty or duplicate companies')
+    if len({(s.get('exchange'),s['symbol']) for s in stocks}) != len(stocks):
+        raise ValueError('Duplicate instrument')
     if not any(s['rs'] is not None for s in stocks):
         raise ValueError('Missing RS batch')
     for s in stocks:

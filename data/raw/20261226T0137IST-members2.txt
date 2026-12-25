@@ -1,0 +1,17 @@
+## Bearings — industry strength (as of 2026-12-24)
+
+Score 72.1 · Outperforming · rank 15 of 251 · 1M change +20.7 · 8 companies
+
+| # | Company | companyKey | Score | Status | 1M Change | Mcap (₹ Cr) |
+|---|---|---|---|---|---|---|
+| 1 | Harsha Engineers International Ltd | 72772 | 94.7 | Outperforming | +35.5 | 4,641 |
+| 2 | Menon Bearings Ltd | 2896 | 86.0 | Outperforming | +16.7 | 2,082 |
+| 3 | NRB Bearings Ltd | 4992 | 76.0 | Outperforming | +64.8 | 4,972 |
+| 4 | SKF India (Industrial) Ltd | 94311 | 73.0 | Outperforming | +56.8 | 13,507 |
+| 5 | Rolex Rings Ltd | 30245 | 60.3 | Consolidating | -17.0 | 4,965 |
+| 6 | Timken India Ltd | 2226 | 54.8 | Accumulating | +11.3 | 23,699 |
+| 7 | Schaeffler India Ltd | 446 | 39.2 | Accumulating | +11.0 | 57,703 |
+| 8 | SKF India Ltd | 37 | 2.5 | Underperforming | -18.0 | 6,774 |
+
+RS Scores range from 0 to 100. Higher scores indicate stronger trends. Outperforming starts at 70. Underperforming is 30 or below. Between those levels, Accumulating means the score came from below and Consolidating means it came from above. 1M change is in score points.
+Page: https://www.stockscans.in/market-scans

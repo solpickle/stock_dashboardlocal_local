@@ -11,7 +11,8 @@ from calculate_rs import momentum, relative, ranks, line
 from calculate_stage import stage
 from normalize_data import number
 from validate_data import validate
-from build_dashboard import build, read
+from build_dashboard import build, read, publish
+from normalize_data import screen_rows
 
 
 class Indicators(unittest.TestCase):
@@ -47,6 +48,32 @@ class Indicators(unittest.TestCase):
     def test_validation(self):
         with self.assertRaises(ValueError):
             validate(dict(day='2026-12-24', stocks=[]))
+
+    def test_duplicate(self):
+        row = dict(id='1',symbol='TEST')
+        with self.assertRaisesRegex(ValueError,'duplicate'):
+            validate(dict(day='2026-12-24', stocks=[row,row]))
+
+    def test_truncation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            prefix = Path(tmp)/'batch'
+            Path(str(prefix)+'-screen0.txt').write_text('**2 stocks match**\n| key | name | industry |\n| 1 | test | Bearings |')
+            with self.assertRaisesRegex(ValueError,'Incomplete'):
+                list(screen_rows(prefix,{'Bearings'}))
+
+    def test_rollback(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            a,b = Path(tmp)/'html',Path(tmp)/'latest'
+            a.write_text('previous')
+            b.write_text('previous')
+            replace = Path.replace
+            def fail_second(path,destination):
+                if destination == b:
+                    raise PermissionError('locked')
+                return replace(path,destination)
+            with patch.object(Path,'replace',fail_second), self.assertRaises(PermissionError):
+                publish({a:'new',b:'new'})
+            self.assertEqual([a.read_text(),b.read_text()],['previous','previous'])
 
     def test_build_and_dedup(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -1,4 +1,5 @@
 {
+  "validationSymbols": ["AKUMS","LAURUSLABS","AARTIPHARM","NRBBEARING","MENONBE","ROLEXRINGS","JYOTICNC","AZAD"],
   "minCap": 1000,
   "minRS": 70,
   "leader": 90,

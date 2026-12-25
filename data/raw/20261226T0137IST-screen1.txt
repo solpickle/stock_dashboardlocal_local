@@ -1,0 +1,9 @@
+## Stock screen
+
+**3 stocks match**.
+
+| companyKey | Name | Industry | Market Capitalization | Price To Earnings | Returns 1Y | Link |
+|---|---|---|---|---|---|---|
+| 35435 | Jyoti CNC Automation Ltd | CNC Machines | 26431.11 | 85.64 | 17.32 | https://www.stockscans.in/company/NSE:JYOTICNC |
+| 71778 | Macpower CNC Machines Ltd | CNC Machines | 2412 | 56.10 | 135.43 | https://www.stockscans.in/company/NSE:MACPOWER |
+| 13320 | Lokesh Machines Ltd | CNC Machines | 784.57 | 145.14 | 118.43 | https://www.stockscans.in/company/NSE:LOKESHMACH |

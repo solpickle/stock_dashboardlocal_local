@@ -16,6 +16,8 @@ def read(path):
 
 def publish(outputs):
     staged = []
+    backups = {path:path.read_bytes() if path.exists() else None for path in outputs}
+    replaced = []
     try:
         for path,text in outputs.items():
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -24,6 +26,14 @@ def publish(outputs):
                 f.write(text)
         for tmp,path in staged:
             tmp.replace(path)
+            replaced.append(path)
+    except OSError:
+        for path in reversed(replaced):
+            if backups[path] is None:
+                path.unlink(missing_ok=True)
+            else:
+                path.write_bytes(backups[path])
+        raise
     finally:
         for tmp,_ in staged:
             tmp.unlink(missing_ok=True)
@@ -42,6 +52,12 @@ def build(prefix=None, root=ROOT):
     else:
         d = old
     validate(d)
+    if prefix and old.get('day') == d['day']:
+        current = {s['id']:s for s in d['stocks']}
+        for previous in old['stocks']:
+            row = current.get(previous['id'])
+            if not row or (previous.get('lines') and not row.get('lines')):
+                raise ValueError('Same-day coverage loss for '+previous['id'])
     d['missing'] = {k:n for k in KEYS+['stage','rating','rel3'] if
                     (n:=sum(s.get(k) is None for s in d['stocks']))}
     past = []
@@ -68,4 +84,3 @@ def build(prefix=None, root=ROOT):
 
 if __name__=='__main__':
     build(*sys.argv[1:])
-

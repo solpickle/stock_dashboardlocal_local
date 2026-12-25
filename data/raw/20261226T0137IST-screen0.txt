@@ -1,0 +1,31 @@
+## Stock screen
+
+**25 stocks match**.
+
+| companyKey | Name | Industry | Market Capitalization | Price To Earnings | Returns 1Y | Link |
+|---|---|---|---|---|---|---|
+| 12030 | Hindustan Aeronautics Ltd | Aerospace and Defence Equipment | 379730.45 | 39.61 | 28.42 | https://www.stockscans.in/company/NSE:HAL |
+| 2298 | Bharat Electronics Ltd | Aerospace and Defence Equipment | 301455.28 | 47.13 | 3.10 | https://www.stockscans.in/company/NSE:BEL |
+| 17540 | Bharat Dynamics Ltd | Aerospace and Defence Equipment | 41047.67 | 84.01 | -24.40 | https://www.stockscans.in/company/NSE:BDL |
+| 39972 | Data Patterns (India) Ltd | Aerospace and Defence Equipment | 29254.98 | 121.55 | 95.55 | https://www.stockscans.in/company/NSE:DATAPATTNS |
+| 34242 | MTAR Technologies Ltd | Aerospace and Defence Equipment | 22659.05 | 169.77 | 200.59 | https://www.stockscans.in/company/NSE:MTARTECH |
+| 2294 | BEML Ltd | Aerospace and Defence Equipment | 19851.93 | 142.38 | 27.60 | https://www.stockscans.in/company/NSE:BEML |
+| 4472 | Astra Microwave Products Ltd | Aerospace and Defence Equipment | 18349.47 | 83.11 | 95.05 | https://www.stockscans.in/company/NSE:ASTRAMICRO |
+| 8034 | Sigma Advanced System Ltd | Aerospace and Defence Equipment | 17990.07 | 80.61 | 368.24 | https://www.stockscans.in/company/NSE:SIGMAADV |
+| 92237 | Azad Engineering Ltd | Aerospace and Defence Equipment | 17984.72 | 131.17 | 68.16 | https://www.stockscans.in/company/NSE:AZAD |
+| 21203 | Zen Technologies Ltd | Aerospace and Defence Equipment | 17117.25 | 81.02 | 36.23 | https://www.stockscans.in/company/NSE:ZENTEC |
+| 34784 | Aequs Ltd | Aerospace and Defence Equipment | 15768.02 | — | 68.38 | https://www.stockscans.in/company/NSE:AEQUS |
+| 71623 | Apollo Micro Systems Ltd | Aerospace and Defence Equipment | 15371.21 | 107.44 | 57.28 | https://www.stockscans.in/company/NSE:APOLLO |
+| 75439 | Paras Defence and Space Technologies Ltd | Aerospace and Defence Equipment | 12708.62 | 122.06 | 135.06 | https://www.stockscans.in/company/NSE:PARAS |
+| 651 | Dynamatic Technologies Ltd | Aerospace and Defence Equipment | 10022.81 | 162.71 | 52.59 | https://www.stockscans.in/company/NSE:DYNAMATECH |
+| 21304 | AXISCADES Technologies Ltd | Aerospace and Defence Equipment | 7447.16 | 122.40 | 29.41 | https://www.stockscans.in/company/NSE:AXISCADES |
+| 14133 | Mishra Dhatu Nigam Ltd | Aerospace and Defence Equipment | 7379.32 | 49.18 | 26.51 | https://www.stockscans.in/company/NSE:MIDHANI |
+| 78328 | Rossell Techsys Ltd | Aerospace and Defence Equipment | 6734.65 | 212.23 | 163.62 | https://www.stockscans.in/company/NSE:ROSSTECH |
+| 78688 | Ideaforge Technology Ltd | Aerospace and Defence Equipment | 4534.28 | 135.40 | 88.40 | https://www.stockscans.in/company/NSE:IDEAFORGE |
+| 20881 | Avantel Ltd | Aerospace and Defence Equipment | 3843.40 | 176.15 | -10.59 | https://www.stockscans.in/company/NSE:AVANTEL |
+| 305 | Jaykay Enterprises Ltd | Aerospace and Defence Equipment | 3170.30 | 14.51 | 5.95 | https://www.stockscans.in/company/BSE:JAYKAY |
+| 88617 | Vinyas Innovative Technologies Ltd | Aerospace and Defence Equipment | 1942.68 | 54.27 | 30.43 | https://www.stockscans.in/company/NSE:VINYAS |
+| 1181 | Sika Interplant Systems Ltd | Aerospace and Defence Equipment | 1882.53 | 54.85 | -1.56 | https://www.stockscans.in/company/BSE:SIKA |
+| 43224 | NIBE Ltd | Aerospace and Defence Equipment | 1710.62 | 961.11 | -4.65 | https://www.stockscans.in/company/BSE:NIBE |
+| 76686 | DCX Systems Ltd | Aerospace and Defence Equipment | 1632.37 | — | -27.57 | https://www.stockscans.in/company/NSE:DCXINDIA |
+| 1486 | High Energy Batteries (India) Ltd | Aerospace and Defence Equipment | 466.79 | 28.27 | -4.28 | https://www.stockscans.in/company/BSE:HIGHENE |

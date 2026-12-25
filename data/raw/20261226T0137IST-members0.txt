@@ -1,0 +1,33 @@
+## Aerospace and Defence Equipment — industry strength (as of 2026-12-24)
+
+Score 76.3 · Outperforming · rank 10 of 251 · 1M change +40.0 · 24 companies
+
+| # | Company | companyKey | Score | Status | 1M Change | Mcap (₹ Cr) |
+|---|---|---|---|---|---|---|
+| 1 | Data Patterns (India) Ltd | 39972 | 95.3 | Outperforming | +48.2 | 29,255 |
+| 2 | Paras Defence and Space Technologies Ltd | 75439 | 95.2 | Outperforming | +68.3 | 12,709 |
+| 3 | Hindustan Aeronautics Ltd | 12030 | 94.0 | Outperforming | +58.7 | 379,730 |
+| 4 | BEML Ltd | 2294 | 93.2 | Outperforming | +16.2 | 19,852 |
+| 5 | Rossell Techsys Ltd | 78328 | 93.2 | Outperforming | +6.7 | 6,735 |
+| 6 | Dynamatic Technologies Ltd | 651 | 92.7 | Outperforming | +5.3 | 10,023 |
+| 7 | Ideaforge Technology Ltd | 78688 | 92.7 | Outperforming | +80.8 | 4,534 |
+| 8 | Zen Technologies Ltd | 21203 | 91.7 | Outperforming | +33.7 | 17,117 |
+| 9 | Astra Microwave Products Ltd | 4472 | 91.0 | Outperforming | +22.7 | 18,349 |
+| 10 | Azad Engineering Ltd | 92237 | 87.3 | Outperforming | +78.8 | 17,985 |
+| 11 | MTAR Technologies Ltd | 34242 | 86.3 | Outperforming | +82.8 | 22,659 |
+| 12 | Jaykay Enterprises Ltd | 305 | 80.8 | Outperforming | +53.8 | 3,170 |
+| 13 | Bharat Electronics Ltd | 2298 | 76.3 | Outperforming | +20.5 | 301,455 |
+| 14 | Vinyas Innovative Technologies Ltd | 88617 | 69.3 | Consolidating | +38.3 | 1,943 |
+| 15 | Sigma Advanced System Ltd | 8034 | 67.8 | Consolidating | -19.7 | 17,990 |
+| 16 | Aequs Ltd | 34784 | 61.5 | Accumulating | +49.3 | 15,768 |
+| 17 | Bharat Dynamics Ltd | 17540 | 48.5 | Accumulating | +45.2 | 41,048 |
+| 18 | Apollo Micro Systems Ltd | 71623 | 39.0 | Consolidating | -40.3 | 15,371 |
+| 19 | Mishra Dhatu Nigam Ltd | 14133 | 34.2 | Accumulating | +21.0 | 7,379 |
+| 20 | Sika Interplant Systems Ltd | 1181 | 19.2 | Underperforming | +12.0 | 1,883 |
+| 21 | AXISCADES Technologies Ltd | 21304 | 8.5 | Underperforming | -38.3 | 7,447 |
+| 22 | Avantel Ltd | 20881 | 6.8 | Underperforming | -43.2 | 3,843 |
+| 23 | DCX Systems Ltd | 76686 | 6.3 | Underperforming | -12.5 | 1,632 |
+| 24 | NIBE Ltd | 43224 | 4.2 | Underperforming | +3.8 | 1,711 |
+
+RS Scores range from 0 to 100. Higher scores indicate stronger trends. Outperforming starts at 70. Underperforming is 30 or below. Between those levels, Accumulating means the score came from below and Consolidating means it came from above. 1M change is in score points.
+Page: https://www.stockscans.in/market-scans
