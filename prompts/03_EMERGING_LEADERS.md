@@ -1,0 +1,7 @@
+# Emerging leaders
+
+Read AGENTS.md and framework/RS_METHODOLOGY.md. Follow the execution contract in AGENTS.md throughout. Resolve overrides and defaults, discover actual Codex MCP tools, verify access and retrieve only relevant public evidence. Preserve original responses and provenance, normalize and validate, calculate with the reusable scripts, and render through the designated template. Save versioned standalone HTML and normalized JSON under reports/YYYY-MM-DD/ using the IST execution date. Return both exact paths, as-of date, coverage, missing fields and connector blockers. Never invent values or access portfolios or trading tools.
+
+Read framework/SECTOR_SCAN_FRAMEWORK.md. Default to latest completed session, cap ≥₹1,000 crore, current RS ≥70 and 1M change ≥15 points. Accept overrides. Use requested industries or the ten strongest improving industries from StockScan. Pull complete screens and ratios as for prompt 02 and apply the thresholds with scripts/report.py scan, including --change 15 or the supplied value.
+
+Review qualifiers using industry deltas, prior RS, price range, turnover, relative volume and trend. Use Zerodha on shortlisted candidates for evidence. Separate transitions from already strong names and extended rallies. Explain exclusions, missing liquidity and conflicting signals. Render emerging_leaders with templates/research.html. Include ranked shortlist, per-company evidence and a separate extended or inconclusive list. Report an empty shortlist honestly.

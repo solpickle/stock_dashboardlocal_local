@@ -1,0 +1,97 @@
+## Stock screen
+
+**91 stocks match**.
+
+| companyKey | Name | Industry | Market Capitalization | Price To Earnings | Returns 1Y | Link |
+|---|---|---|---|---|---|---|
+| 4325 | Sun Pharmaceutical Industries Ltd | Pharma Formulations | 511178.32 | 46.62 | 22.65 | https://www.stockscans.in/company/NSE:SUNPHARMA |
+| 3616 | Torrent Pharmaceuticals Ltd | Pharma Formulations | 194558.16 | 86.40 | 33.40 | https://www.stockscans.in/company/NSE:TORNTPHARM |
+| 20883 | Zydus Lifesciences Ltd | Pharma Formulations | 130692.95 | 31.31 | 42.75 | https://www.stockscans.in/company/NSE:ZYDUSLIFE |
+| 114 | Cipla Ltd | Pharma Formulations | 124140.68 | 42.84 | 2.69 | https://www.stockscans.in/company/NSE:CIPLA |
+| 38451 | Mankind Pharma Ltd | Pharma Formulations | 116076.47 | 51.72 | 28.12 | https://www.stockscans.in/company/NSE:MANKIND |
+| 815 | Dr Reddys Laboratories Ltd | Pharma Formulations | 111053.10 | 39.56 | 5.03 | https://www.stockscans.in/company/NSE:DRREDDY |
+| 4666 | Aurobindo Pharma Ltd | Pharma Formulations | 110961.63 | 27.97 | 59.20 | https://www.stockscans.in/company/NSE:AUROPHARMA |
+| 3026 | Lupin Ltd | Pharma Formulations | 97084.70 | 18.18 | 0.75 | https://www.stockscans.in/company/NSE:LUPIN |
+| 20600 | Glenmark Pharmaceuticals Ltd | Pharma Formulations | 92930.94 | 64.02 | 63 | https://www.stockscans.in/company/NSE:GLENMARK |
+| 14801 | Biocon Ltd | Pharma Formulations | 68267.89 | 140.10 | 5.16 | https://www.stockscans.in/company/NSE:BIOCON |
+| 19299 | Alkem Laboratories Ltd | Pharma Formulations | 63076.52 | 30.51 | -5.22 | https://www.stockscans.in/company/NSE:ALKEM |
+| 14546 | Gland Pharma Ltd | Pharma Formulations | 55479.56 | 44.84 | 103.76 | https://www.stockscans.in/company/NSE:GLAND |
+| 3617 | Ipca Laboratories Ltd | Pharma Formulations | 45473.94 | 31.56 | 26.70 | https://www.stockscans.in/company/NSE:IPCALAB |
+| 16966 | Emcure Pharmaceuticals Ltd | Pharma Formulations | 42420.72 | 38.77 | 58.44 | https://www.stockscans.in/company/NSE:EMCURE |
+| 13504 | Ajanta Pharma Ltd | Pharma Formulations | 41396.43 | 32.77 | 21.15 | https://www.stockscans.in/company/NSE:AJANTPHARM |
+| 8021 | Wockhardt Ltd | Pharma Formulations | 37130.78 | 90.52 | 59 | https://www.stockscans.in/company/NSE:WOCKPHARMA |
+| 34163 | Rubicon Research Ltd | Pharma Formulations | 34762.60 | 106.32 | 209.95 | https://www.stockscans.in/company/NSE:RUBICON |
+| 40294 | Alembic Pharmaceuticals Ltd | Pharma Formulations | 23115.82 | 27.40 | 37.19 | https://www.stockscans.in/company/NSE:APLLTD |
+| 12632 | Granules India Ltd | Pharma Formulations | 23038.98 | 29.22 | 37.92 | https://www.stockscans.in/company/NSE:GRANULES |
+| 592 | Jubilant Pharmova Ltd | Pharma Formulations | 18689.25 | 70.64 | 10.01 | https://www.stockscans.in/company/NSE:JUBLPHARMA |
+| 66197 | ERIS Lifesciences Ltd | Pharma Formulations | 18219.15 | 25.52 | -15 | https://www.stockscans.in/company/NSE:ERIS |
+| 4684 | Natco Pharma Ltd | Pharma Formulations | 16934.20 | 18.81 | -5.78 | https://www.stockscans.in/company/NSE:NATCOPHARM |
+| 71174 | Corona Remedies Ltd | Pharma Formulations | 15981.13 | 77.19 | 93.89 | https://www.stockscans.in/company/NSE:CORONA |
+| 34484 | Akums Drugs & Pharmaceuticals Ltd | Pharma Formulations | 15122.41 | 40.44 | 115.28 | https://www.stockscans.in/company/NSE:AKUMS |
+| 4464 | Caplin Point Laboratories Ltd | Pharma Formulations | 14928.70 | 21.67 | -0.31 | https://www.stockscans.in/company/NSE:CAPLIPOINT |
+| 3285 | Marksans Pharma Ltd | Pharma Formulations | 12810.26 | 22.87 | 55.11 | https://www.stockscans.in/company/NSE:MARKSANS |
+| 16996 | Strides Pharma Science Ltd | Pharma Formulations | 8876.49 | 14.39 | 2.63 | https://www.stockscans.in/company/NSE:STAR |
+| 4916 | Suven Life Sciences Ltd | Pharma Formulations | 8270.61 | — | 74.63 | https://www.stockscans.in/company/NSE:SUVEN |
+| 79 | Bliss GVS Pharma Ltd | Pharma Formulations | 7953.53 | 49.11 | 324.91 | https://www.stockscans.in/company/NSE:BLISSGVS |
+| 14482 | FDC Ltd | Pharma Formulations | 5619.97 | 18.21 | -14.37 | https://www.stockscans.in/company/NSE:FDC |
+| 93477 | Senores Pharmaceuticals Ltd | Pharma Formulations | 5233.99 | 37.01 | 39.21 | https://www.stockscans.in/company/NSE:SENORES |
+| 29175 | RPG Life Sciences Ltd | Pharma Formulations | 4142.86 | 37.38 | 6.49 | https://www.stockscans.in/company/NSE:RPGLIFE |
+| 68403 | Kwality Pharmaceuticals Ltd | Pharma Formulations | 4132.89 | 43.09 | 242.86 | https://www.stockscans.in/company/BSE:KPL |
+| 2285 | Gufic BioSciences Ltd | Pharma Formulations | 4106.57 | 51.32 | 19.68 | https://www.stockscans.in/company/NSE:GUFICBIO |
+| 5269 | Fredun Pharmaceuticals Ltd | Pharma Formulations | 2954.78 | 51.70 | 202.78 | https://www.stockscans.in/company/BSE:FREDUN |
+| 7927 | Ind-Swift Laboratories Ltd | Pharma Formulations | 2681.77 | 31.10 | 230.25 | https://www.stockscans.in/company/NSE:INDSWFTLAB |
+| 12579 | Indoco Remedies Ltd | Pharma Formulations | 2311.56 | 73 | 6.71 | https://www.stockscans.in/company/NSE:INDOCO |
+| 71606 | Beta Drugs Ltd | Pharma Formulations | 2000.16 | 36.93 | 13.09 | https://www.stockscans.in/company/NSE:BETA |
+| 3882 | Bharat Parenterals Ltd | Pharma Formulations | 1967.38 | — | 106.27 | https://www.stockscans.in/company/BSE:BPLPHARMA |
+| 95970 | Sai Parenterals Ltd | Pharma Formulations | 1961.34 | 74.36 | — | https://www.stockscans.in/company/NSE:SAIPARENT |
+| 67906 | Bajaj Healthcare Ltd | Pharma Formulations | 1584.70 | 77.62 | 10.37 | https://www.stockscans.in/company/NSE:BAJAJHCARE |
+| 17 | Amrutanjan Health Care Ltd | Pharma Formulations | 1508.56 | 26.33 | -22.75 | https://www.stockscans.in/company/NSE:AMRUTANJAN |
+| 28611 | Bafna Pharmaceuticals Ltd | Pharma Formulations | 1500.76 | 130.53 | 268.54 | https://www.stockscans.in/company/NSE:BAFNAPH |
+| 2171 | Jagsonpal Pharmaceuticals Ltd | Pharma Formulations | 1432.25 | 31.74 | 8.33 | https://www.stockscans.in/company/NSE:JAGSNPHARM |
+| 92465 | Accent Microcell Ltd | Pharma Formulations | 1359.70 | 23.68 | 71.21 | https://www.stockscans.in/company/NSE:ACCENTMIC |
+| 12683 | Lincoln Pharmaceuticals Ltd | Pharma Formulations | 1317.15 | 13.59 | 36.67 | https://www.stockscans.in/company/NSE:LINCOLN |
+| 4284 | Zim Laboratories Ltd | Pharma Formulations | 927.17 | 326.02 | 145.37 | https://www.stockscans.in/company/NSE:ZIMLAB |
+| 4895 | Themis Medicare Ltd | Pharma Formulations | 768.76 | 15.18 | -18.90 | https://www.stockscans.in/company/NSE:THEMISMED |
+| 3630 | Kilitch Drugs (India) Ltd | Pharma Formulations | 677.24 | 27.83 | 10.91 | https://www.stockscans.in/company/NSE:KILITCH |
+| 93847 | Influx Healthtech Ltd | Pharma Formulations | 625.06 | 27.72 | 17.93 | https://www.stockscans.in/company/NSE:INFLUX |
+| 77345 | Trident Lifeline Ltd | Pharma Formulations | 508.78 | 19.08 | 36.45 | https://www.stockscans.in/company/BSE:TLL |
+| 1254 | Albert David Ltd | Pharma Formulations | 450.84 | 15.68 | 5.50 | https://www.stockscans.in/company/NSE:ALBERTDAVD |
+| 5905 | Medicamen Biotech Ltd | Pharma Formulations | 334.27 | 26.74 | -37.93 | https://www.stockscans.in/company/NSE:MEDICAMEQ |
+| 4720 | BDH Industries Ltd | Pharma Formulations | 279.34 | 24.55 | 12.59 | https://www.stockscans.in/company/BSE:BDH |
+| 96003 | Accretion Nutraveda Ltd | Pharma Formulations | 272.73 | 34.06 | — | https://www.stockscans.in/company/BSE:ANL |
+| 677 | Lyka Labs Ltd | Pharma Formulations | 270.10 | — | -0.47 | https://www.stockscans.in/company/NSE:LYKALABS |
+| 7341 | Zenotech Laboratories Ltd | Pharma Formulations | 234.97 | — | -16.74 | https://www.stockscans.in/company/BSE:ZENOTECH |
+| 3676 | Coral Laboratories Ltd | Pharma Formulations | 209.39 | 9.57 | 21.72 | https://www.stockscans.in/company/BSE:CORALAB |
+| 93343 | Sat Kartar Life Ltd | Pharma Formulations | 209.21 | 10.95 | -13.43 | https://www.stockscans.in/company/NSE:SATKARTAR |
+| 94417 | Asston Pharmaceuticals Ltd | Pharma Formulations | 202.56 | 38.32 | 120.22 | https://www.stockscans.in/company/BSE:APL |
+| 6710 | Sanjivani Paranteral Ltd | Pharma Formulations | 187.64 | 18.83 | -33.57 | https://www.stockscans.in/company/BSE:SANJIVIN |
+| 40505 | Brooks Laboratories Ltd | Pharma Formulations | 181.10 | 2.49 | -31.69 | https://www.stockscans.in/company/NSE:BROOKS |
+| 95758 | Bio Medica Laboratories Ltd | Pharma Formulations | 178.57 | 0.25 | — | https://www.stockscans.in/company/NSE:BMLL |
+| 74131 | Cian Healthcare Ltd | Pharma Formulations | 145.60 | — | 1046.46 | https://www.stockscans.in/company/BSE:CHCL |
+| 92906 | Quest Laboratories Ltd | Pharma Formulations | 140.93 | 8.86 | -11.89 | https://www.stockscans.in/company/NSE:QUESTLAB |
+| 366 | Makers Laboratories Ltd | Pharma Formulations | 136.21 | 18.21 | 100.65 | https://www.stockscans.in/company/BSE:MAKERSL |
+| 71781 | Medico Remedies Ltd | Pharma Formulations | 135.76 | 9.92 | -69.84 | https://www.stockscans.in/company/NSE:MEDICO |
+| 2018 | Parnax Lab Ltd | Pharma Formulations | 110.43 | 14.70 | -25.81 | https://www.stockscans.in/company/BSE:PARNAXLAB |
+| 27710 | Alpa Laboratories Ltd | Pharma Formulations | 101.79 | 75.59 | -38.27 | https://www.stockscans.in/company/NSE:ALPA |
+| 3844 | Pharmaids Pharmaceuticals Ltd | Pharma Formulations | 93.42 | — | -46.88 | https://www.stockscans.in/company/BSE:PHARMAID |
+| 2899 | Mercury Laboratories Ltd | Pharma Formulations | 79.92 | 25.03 | -18.66 | https://www.stockscans.in/company/BSE:MERCURYLAB |
+| 92356 | Zenith Drugs Ltd | Pharma Formulations | 78.88 | 18.62 | -12.30 | https://www.stockscans.in/company/NSE:ZENITHDRUG |
+| 2597 | Phaarmasia Ltd | Pharma Formulations | 58.69 | 3.71 | -20.70 | https://www.stockscans.in/company/BSE:PHRMASI |
+| 70392 | ANG Lifesciences India Ltd | Pharma Formulations | 54.11 | — | 40.47 | https://www.stockscans.in/company/BSE:ANG |
+| 4316 | Vista Pharmaceuticals Ltd | Pharma Formulations | 35.64 | — | -29.99 | https://www.stockscans.in/company/BSE:VISTAPH |
+| 92885 | Medicamen Organics Ltd | Pharma Formulations | 35.56 | — | -6.46 | https://www.stockscans.in/company/NSE:MEDIORG |
+| 3500 | Gujarat Terce Laboratories Ltd | Pharma Formulations | 34.35 | 17.36 | -6.17 | https://www.stockscans.in/company/BSE:GUJTERC |
+| 4291 | Sandu Pharmaceuticals Ltd | Pharma Formulations | 33.20 | 15.41 | -10.94 | https://www.stockscans.in/company/BSE:SANDUPHQ |
+| 4148 | Bharat Immunological & Biological Corporation Ltd | Pharma Formulations | 31.52 | — | -64.55 | https://www.stockscans.in/company/BSE:BIBCL |
+| 76743 | JFL Life Sciences Ltd | Pharma Formulations | 30.69 | 3.44 | -30.39 | https://www.stockscans.in/company/NSE:JFLLIFE |
+| 91669 | Sunrest Lifescience Ltd | Pharma Formulations | 30.68 | 21.09 | 86.34 | https://www.stockscans.in/company/NSE:SUNREST |
+| 3368 | Panjon Ltd | Pharma Formulations | 30.18 | 586 | -0.28 | https://www.stockscans.in/company/BSE:PANJON |
+| 3347 | Norris Medicines Ltd | Pharma Formulations | 23.67 | — | 40.06 | https://www.stockscans.in/company/BSE:NORRIS |
+| 5117 | Zenith Health Care Ltd | Pharma Formulations | 16.55 | 308 | -9.68 | https://www.stockscans.in/company/BSE:ZENITHHE |
+| 5989 | Colinz Laboratories Ltd | Pharma Formulations | 16.22 | 5.83 | 35.58 | https://www.stockscans.in/company/BSE:COLINZ |
+| 7112 | Unjha Formulations Ltd | Pharma Formulations | 11.70 | 72.53 | 3.65 | https://www.stockscans.in/company/BSE:UNJHAFOR |
+| 6822 | Desh Rakshak Aushdhalaya Ltd | Pharma Formulations | 10.40 | 16.74 | -42.97 | https://www.stockscans.in/company/BSE:DESHRAK |
+| 5655 | Adline Chem Lab Ltd | Pharma Formulations | 9.24 | — | 79.84 | https://www.stockscans.in/company/BSE:ADLINE |
+| 7505 | Ganga Pharmaceuticals Ltd | Pharma Formulations | 7.39 | 78.13 | 5.93 | https://www.stockscans.in/company/BSE:GANGAPHARM |
+| 76237 | Fabino Enterprises Ltd | Pharma Formulations | 4.69 | — | 33.37 | https://www.stockscans.in/company/BSE:FABINO |
+| 14103 | MPS Pharmaa Ltd | Pharma Formulations | 4.17 | — | 17.84 | https://www.stockscans.in/company/BSE:ADVIKLA |

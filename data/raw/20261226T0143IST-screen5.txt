@@ -1,0 +1,34 @@
+## Stock screen
+
+**28 stocks match**.
+
+| companyKey | Name | Industry | Market Capitalization | Price To Earnings | Returns 1Y | Link |
+|---|---|---|---|---|---|---|
+| 74679 | Cohance Lifesciences Ltd | Pharma API | 23001.38 | 484.80 | 12.11 | https://www.stockscans.in/company/NSE:COHANCE |
+| 5031 | Shilpa Medicare Ltd | Pharma API | 18682.95 | 56.19 | 199.64 | https://www.stockscans.in/company/NSE:SHILPAMED |
+| 75599 | Alivus Life Sciences Ltd | Pharma API | 18446.62 | 27.50 | 65.80 | https://www.stockscans.in/company/NSE:ALIVUS |
+| 72610 | Concord Biotech Ltd | Pharma API | 11777.69 | 42.13 | -16.46 | https://www.stockscans.in/company/NSE:CONCORDBIO |
+| 36114 | Symbiotec Pharmalab Ltd | Pharma API | 11681.12 | 86.20 | — | https://www.stockscans.in/company/NSE:SYMBIOTEC |
+| 75909 | Aarti Pharmalabs Ltd | Pharma API | 11023.04 | 42.94 | 59.99 | https://www.stockscans.in/company/NSE:AARTIPHARM |
+| 3135 | Orchid Pharma Ltd | Pharma API | 6483.17 | 151.84 | 40.16 | https://www.stockscans.in/company/NSE:ORCHPHARMA |
+| 75656 | Supriya Lifescience Ltd | Pharma API | 5305.02 | 29.95 | -12.85 | https://www.stockscans.in/company/NSE:SUPRIYA |
+| 2975 | Aarti Drugs Ltd | Pharma API | 4924.02 | 21.54 | 27.84 | https://www.stockscans.in/company/NSE:AARTIDRUGS |
+| 25807 | SMS Pharmaceuticals Ltd | Pharma API | 4735.98 | 39.94 | 62.24 | https://www.stockscans.in/company/NSE:SMSPHARMA |
+| 1973 | IOL Chemicals & Pharmaceuticals Ltd | Pharma API | 4551.14 | 22.41 | 86.90 | https://www.stockscans.in/company/NSE:IOLCP |
+| 216 | Gujarat Themis Biosyn Ltd | Pharma API | 4480.32 | 209.16 | -26.18 | https://www.stockscans.in/company/BSE:GUJTHEM |
+| 2685 | Morepen Laboratories Ltd | Pharma API | 4241.71 | 22.57 | 86.08 | https://www.stockscans.in/company/NSE:MOREPENLAB |
+| 70281 | Solara Active Pharma Sciences Ltd | Pharma API | 3694.27 | 99.33 | 36.29 | https://www.stockscans.in/company/NSE:SOLARA |
+| 94105 | Anlon Healthcare Ltd | Pharma API | 1415.42 | 32.48 | 90.49 | https://www.stockscans.in/company/NSE:AHCL |
+| 146 | Fermenta Biotech Ltd | Pharma API | 1323.95 | 25.23 | 27.62 | https://www.stockscans.in/company/BSE:FERMENTA |
+| 2916 | Anuh Pharma Ltd | Pharma API | 772.23 | 16.15 | -2.18 | https://www.stockscans.in/company/BSE:ANUHPHR |
+| 2393 | Wanbury Ltd | Pharma API | 588.25 | 10.44 | -29.52 | https://www.stockscans.in/company/NSE:WANBURY |
+| 68575 | Haleos Labs Limited | Pharma API | 558.85 | 43.14 | 40.85 | https://www.stockscans.in/company/NSE:HALEOSLABS |
+| 79218 | Valiant Laboratories Ltd | Pharma API | 427.17 | 26.30 | 4.89 | https://www.stockscans.in/company/NSE:VALIANTLAB |
+| 4277 | Astal Laboratories Ltd | Pharma API | 235.68 | 6.22 | -38.89 | https://www.stockscans.in/company/BSE:ASTALLTD |
+| 23920 | Nectar Lifescience Ltd | Pharma API | 164.15 | — | -60.03 | https://www.stockscans.in/company/NSE:NECLIFE |
+| 6001 | Syschem (India) Ltd | Pharma API | 148.73 | 19.67 | -41.33 | https://www.stockscans.in/company/BSE:SYSCHEM |
+| 20249 | Mangalam Drugs and Organics Ltd | Pharma API | 40.68 | — | 7.08 | https://www.stockscans.in/company/NSE:MANGALAM |
+| 2723 | Vasundhara Rasayans Ltd | Pharma API | 35.58 | 9.15 | -35.10 | https://www.stockscans.in/company/BSE:VRL |
+| 67941 | Lasa Supergenerics Ltd | Pharma API | 17.69 | — | -61.29 | https://www.stockscans.in/company/NSE:LASA |
+| 93253 | Solara Active Pharma Sciences Ltd Partly Paidup | Pharma API | 5.23 | — | -22.83 | https://www.stockscans.in/company/BSE:SOLARAPP1 |
+| 1527 | Triochem Products Ltd | Pharma API | 0.43 | — | — | https://www.stockscans.in/company/BSE:TRIPR |

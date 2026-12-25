@@ -17,10 +17,11 @@ if(past.length){
  for(const g of groups) g.since=previous[g.industry]==null?null:g.strength-previous[g.industry]
 }
 const cols = {symbol:'Symbol',name:'Company',rs:'StockScan RS',d1:'Δ RS 1M',d3:'Δ RS 3M',cap:'Cap ₹ cr',close:'Close ₹',pe:'P/E',gap:'Below 52W high',rel3:'vs Nifty 500 3M',r3:'Return 3M',r6:'Return 6M',r12:'Return 1Y',stage:'Stage est.',forensic:'Forensic',sector:'Sector',industry:'Industry',rating:'MarketRadar RS Rating',peer:'vs industry 3M',dw:'Δ RS 1W',d6:'Δ RS 6M',r1:'Return 1M',rel1:'vs Nifty 500 1M',rel6:'vs Nifty 500 6M',rel12:'vs Nifty 500 1Y',ma50:'SMA 50D',ma200:'SMA 200D',ma30:'SMA 30W',volumeRatio:'Volume / avg 20D',roce:'ROCE',opm:'OPM',debt:'Debt / equity',exchange:'Exchange'}
-const defaults = {cap:c.minCap,rs:c.minRS}
+const defaults = {cap:c.minCap,rs:c.minRS,...(data.report?.filters||{})}
 let prefs = {}, persistent = true
 try { prefs = JSON.parse(localStorage.getItem('radar.v1')) || {} } catch {persistent=false}
 let {filters:f={...defaults},watch=[],hidden=Object.keys(cols).slice(19)}=prefs
+if(data.report) f={...defaults}
 let tab=0, view=0, key='strength', dir=-1, rows=[], fields=[]
 function save(){
  try {localStorage.setItem('radar.v1',JSON.stringify({filters:f,watch,hidden}))}
@@ -54,6 +55,7 @@ function filters(){
 }
 function openTab(i){
  tab=i; key=i===0?'strength':i===2&&view!==0?'d1':'rs'; dir=i===2&&view===4?1:-1
+ if(i===1 && data.report){key=data.report.sort;dir=data.report.direction}
  $('nav').innerHTML=tabs.map((t,j)=>'<button data-tab="'+j+'" class="'+(i===j?'active':'')+'">'+t+(j===3?' · '+watch.length:'')+'</button>').join('')
  $('#page').innerHTML=(i===1?filters():i===2?'<div class="views">'+views.map((v,j)=>'<button data-view="'+j+'" class="'+(j===view?'active':'')+'">'+v+'</button>').join('')+'</div>':'')+
  '<div class="bar"><h2>'+['Industry strength','Scanner results',views[view],'Research watchlist'][i]+'</h2><span id="count"></span>'+
@@ -127,4 +129,8 @@ $('#meta').innerHTML='<b>'+stocks.length+'</b> companies <b>'+groups.length+'</b
 $('#info').innerHTML='<details open><summary>Coverage & missing values</summary><p>'+Object.entries(data.missing).map(([k,n])=>(cols[k]||k)+' '+n).join(' · ')+'</p></details>'+
  '<p>StockScan · All screen matches. Members shows the strength universe. Zerodha · '+stocks.filter(s=>s.lines).length+' stocks with daily candles. Nifty 500 through '+fmt(data.benchmarkDate)+'. Eligible histories '+data.universe+'. Adjustment status unverified. Stage — means insufficient or ambiguous evidence.</p>'+
  '<p>'+esc(data.issues.join(' '))+'</p><p>Refreshed '+esc(data.refresh)+' · Research screens only · <a href="../METHODOLOGY.md">Methodology</a></p>'
-save();openTab(0)
+if(data.report){
+ $('#asof').textContent='Market data · '+data.day
+ $('#info').innerHTML='<details open><summary>Missing values</summary><p>'+Object.entries(data.missing).map(([k,n])=>(cols[k]||k)+' '+n).join(' · ')+'</p></details><p>'+esc(data.issues.join(' '))+'</p>'
+}
+save();openTab(data.report?1:0)

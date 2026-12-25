@@ -1,0 +1,7 @@
+# Sector RS scan
+
+Read AGENTS.md and framework/RS_METHODOLOGY.md. Follow the execution contract in AGENTS.md throughout. Resolve overrides and defaults, discover actual Codex MCP tools, verify access and retrieve only relevant public evidence. Preserve original responses and provenance, normalize and validate, calculate with the reusable scripts, and render through the designated template. Save versioned standalone HTML and normalized JSON under reports/YYYY-MM-DD/ using the IST execution date. Return both exact paths, as-of date, coverage, missing fields and connector blockers. Never invent values or access portfolios or trading tools.
+
+Read framework/SECTOR_SCAN_FRAMEWORK.md. Resolve selected sectors into their exact StockScan industries. Ask for scope if missing. Use the latest completed session, minimum capitalization ₹1,000 crore, StockScan RS ≥70 and descending RS unless overridden. Use StockScan industry screens, strength membership and ratio batches. Supplement with Zerodha candles where needed for stage or trend validation. Verify the Nifty 500 session. Keep every constituent available to local filters.
+
+Run scripts/report.py scan with the batch prefix and exact industry names. Use templates/scan.html. Verify the opening filters and sorting. Include symbol, name, industry, cap, close, P/E, provider RS, 1M and 3M score changes, eligible independent rating, relative 3M, distance to high, 3M and 6M returns, estimated stage and forensic score. Check sector selection, search, numeric sort, column controls and CSV locally.

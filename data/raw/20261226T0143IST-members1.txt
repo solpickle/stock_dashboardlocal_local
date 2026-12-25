@@ -1,0 +1,12 @@
+## CNC Machines — industry strength (as of 2026-12-24)
+
+Score 74.6 · Outperforming · rank 13 of 251 · 1M change +8.4 · 3 companies
+
+| # | Company | companyKey | Score | Status | 1M Change | Mcap (₹ Cr) |
+|---|---|---|---|---|---|---|
+| 1 | Jyoti CNC Automation Ltd | 35435 | 87.3 | Outperforming | +4.2 | 26,431 |
+| 2 | Macpower CNC Machines Ltd | 71778 | 80.0 | Outperforming | +11.7 | 2,412 |
+| 3 | Lokesh Machines Ltd | 13320 | 35.2 | Accumulating | +7.3 | 785 |
+
+RS Scores range from 0 to 100. Higher scores indicate stronger trends. Outperforming starts at 70. Underperforming is 30 or below. Between those levels, Accumulating means the score came from below and Consolidating means it came from above. 1M change is in score points.
+Page: https://www.stockscans.in/market-scans

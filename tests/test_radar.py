@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT/'src'))
+sys.path.insert(0,str(ROOT/'scripts'))
 from calculate_rs import momentum, relative, ranks, line
 from calculate_stage import stage
 from normalize_data import number
@@ -78,7 +78,7 @@ class Indicators(unittest.TestCase):
     def test_build_and_dedup(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)
-            for f in ('config/settings.json','config/sectors.json','dashboard/template.html'):
+            for f in ('config/settings.json','config/sectors.json','templates/scan.html'):
                 (root/f).parent.mkdir(exist_ok=True)
                 (root/f).write_bytes((ROOT/f).read_bytes())
             sample=dict(day='2025-01-01',stocks=[dict(id='1',symbol='TEST',name='</script>',rs=80,

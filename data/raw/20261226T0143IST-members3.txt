@@ -1,0 +1,23 @@
+## Pharma CRAMS — industry strength (as of 2026-12-24)
+
+Score 71.8 · Outperforming · rank 17 of 251 · 1M change +2.6 · 14 companies
+
+| # | Company | companyKey | Score | Status | 1M Change | Mcap (₹ Cr) |
+|---|---|---|---|---|---|---|
+| 1 | Acutaas Chemicals Ltd | 73056 | 97.3 | Outperforming | +10.2 | 37,169 |
+| 2 | Laurus Labs Ltd | 45955 | 96.7 | Outperforming | +8.8 | 157,555 |
+| 3 | Sai Life Sciences Ltd | 68121 | 96.7 | Outperforming | +9.3 | 47,843 |
+| 4 | Divis Laboratories Ltd | 21188 | 94.0 | Outperforming | +5.2 | 343,224 |
+| 5 | Piramal Pharma Ltd | 76066 | 92.7 | Outperforming | +5.5 | 36,107 |
+| 6 | Anthem Biosciences Ltd | 33976 | 90.5 | Outperforming | +1.2 | 60,199 |
+| 7 | Neuland Laboratories Ltd | 3800 | 86.7 | Outperforming | +34.3 | 30,375 |
+| 8 | Hikal Ltd | 4401 | 74.3 | Outperforming | -3.3 | 2,905 |
+| 9 | Syngene International Ltd | 25767 | 59.7 | Consolidating | -5.3 | 18,068 |
+| 10 | Windlas Biotech Ltd | 36133 | 12.2 | Underperforming | -34.5 | 1,912 |
+| 11 | Blue Jet Healthcare Ltd | 77761 | 6.5 | Underperforming | -5.0 | 9,143 |
+| 12 | Innova Captab Ltd | 74713 | 6.5 | Underperforming | -3.3 | 5,509 |
+| 13 | OneSource Specialty Pharma Ltd | 89433 | 2.5 | Underperforming | -61.2 | 15,198 |
+| 14 | Dishman Carbogen Amcis Ltd | 67697 | 0.0 | Underperforming | +0.0 | 1,639 |
+
+RS Scores range from 0 to 100. Higher scores indicate stronger trends. Outperforming starts at 70. Underperforming is 30 or below. Between those levels, Accumulating means the score came from below and Consolidating means it came from above. 1M change is in score points.
+Page: https://www.stockscans.in/market-scans

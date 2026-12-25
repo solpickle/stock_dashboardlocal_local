@@ -77,7 +77,7 @@ def normalize(prefix, cfg, themes):
                 for key, v in zip(ids,values,strict=True):
                     metrics.setdefault(key,{})[KEYS[FIELDS.index(label)]] = number(v)
     bench = {b['date'][:10]:b['close'] for b in candles(raw('benchmark'),day)}
-    if len(bench) < 253:
+    if len(bench) < 253 and (bench or not cfg.get('optionalBenchmark')):
         raise ValueError('Incomplete benchmark')
     stocks, issues, scores = [], [], {}
     for key,name,industry,cap,pe,annual,url in screen_rows(prefix, groups, day):

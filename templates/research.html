@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MarketRadar · Research</title><link rel="stylesheet" href="styles.css">
+<style>section,h2{margin-top:24px}td:first-child,th:first-child{text-align:left}td{white-space:normal;min-width:95px}th{cursor:pointer}input{width:100%}</style></head>
+<body><header><strong>Market<span>Radar</span></strong><small>RESEARCH</small></header>
+<main><p><input type="search" placeholder="Filter all tables"></p>@@SECTIONS@@</main>
+<script>
+document.querySelector('input').oninput=e=>{
+ for(const tr of document.querySelectorAll('tbody tr')) tr.hidden=!tr.textContent.toLowerCase().includes(e.target.value.toLowerCase())
+}
+for(const th of document.querySelectorAll('th')) th.onclick=()=>{
+ const body=th.closest('table').tBodies[0], direction=th.asc?1:-1
+ th.asc=!th.asc
+ const value=r=>r.cells[th.cellIndex].textContent.replace(/[,₹%]/g,'').trim()
+ body.append(...[...body.rows].sort((a,b)=>{
+  const x=value(a),y=value(b)
+  if(x==='—'||y==='—')return Number(x==='—')-Number(y==='—')
+  return direction*(isNaN(x)||isNaN(y)?x.localeCompare(y):Number(x)-Number(y))
+ }))
+}
+</script></body></html>

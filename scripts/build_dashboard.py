@@ -67,7 +67,7 @@ def build(prefix=None, root=ROOT):
             past.append([snap['day'],{s['id']:[s.get(k) for k in ('rs','close','rel3','peer')]
                                      for s in snap['stocks']},
                          {g['industry']:g['strength'] for g in snap['groups']}])
-    template = (root/'dashboard/template.html').read_text(encoding='utf8')
+    template = (root/'templates/scan.html').read_text(encoding='utf8')
     payload = json.dumps(dict(d,config=cfg,past=past),allow_nan=False).replace('<',r'\u003c')
     html = template.replace('@@DATA@@',payload)
     if payload not in html:

@@ -1,23 +1,36 @@
 # MarketRadar
 
-Open [dashboard/index.html](dashboard/index.html) in Chrome or Edge. Keep styles.css and app.js beside it. The market snapshot is embedded, so no server, installation or network is required. Company report links are optional and online.
+Ask Codex to execute a Markdown prompt. Each run produces a standalone HTML research report and a matching JSON file. Open the HTML in Chrome or Edge, even offline. No installation or server is needed to read reports.
 
-Select an industry to see its complete local list. This replaces the saved filters. Defaults restores ₹1,000 crore and RS 70. Click headers to sort, a star to save, and a ticker to inspect comparisons. The three-month comparison columns show percentages and score changes show points. CSV exports the visible columns of the current result. Preferences and stars belong to this browser and local path. Storage restrictions can limit them to one session.
+[Open the five-industry RS scan](reports/2026-12-26/sector_rs_scan.html) · [Normalized data](reports/2026-12-26/sector_rs_scan.json)
 
-## Verified snapshot
+## Examples
 
-24 December 2026 was the last date returned by both [StockScan industry strength](https://www.stockscans.in/market-scans) and Zerodha Nifty 500 candles. StockScan screen and ratios supply latest values without their own explicit date. Their date is inferred from that batch. All eight validation closes matched Zerodha. Six unfiltered StockScan screens returned 187 distinct companies including all 114 members listed by the strength service. Breadth and rank come directly from strength, while Scanned counts local rows.
+- Execute prompts/01_SECTOR_RADAR.md.
+- Execute prompts/02_SECTOR_RS_SCAN.md for Bearings.
+- Execute prompts/03_EMERGING_LEADERS.md with minimum market cap ₹2,000 crore.
+- Execute prompts/04_COMPANY_DEEP_DIVE.md for AKUMS.
+- Compare the latest Pharma report against the previous Pharma report.
 
-The snapshot has 91 Pharma Formulations, 28 Pharma API, 21 Pharma CRAMS, 25 Aerospace and Defence Equipment, 19 Bearings and 3 CNC Machines companies. Daily OHLCV covers eleven companies and Nifty 500. See the [validation report](reports/data_validation.md). Other themes await verified industry mappings. No market-wide ranking is available for this sample.
+The deep dive requires the original Cheetah Investment Playbook V3. Supply it as framework/CHEETAH_INVESTMENT_PLAYBOOK_V3.md. The other prompts work independently.
 
-## Maintenance
+## Reading reports
 
-Ask Codex to **refresh MarketRadar** in this folder. See [AGENTS.md](AGENTS.md) for the acquisition contract. Python 3.11+ uses only the standard library. If the Windows python alias fails, use the Python executable bundled with Codex.
+The folder records the research date in India. Check the market date inside the report. Repeated names receive version suffixes. The scan opens with its requested filters and sort. Clear shows all companies, an industry row drills into its constituents, and CSV exports visible columns for filtered results. Saved stars depend on the browser and local path. External company links are optional.
 
-- Run `python src/build_dashboard.py` to rebuild from processed data.
-- Run `python src/build_dashboard.py data/raw/20261226T0137IST` to reprocess this batch while it is current. This updates the refresh timestamp.
-- Run `python -m unittest discover -s tests` and `python tests/browser.py` on Windows with Chrome or Edge to verify the build.
+The 26 December 2026 acceptance run uses 24 December market data. Five unfiltered screens returned 162 stocks, including 44 meeting ₹1,000 crore and RS 70. Nine companies have independent daily histories. Latest StockScan ratios have inferred dates. The universe is too narrow for a market-wide rating.
 
-Edit dashboard/template.html, dashboard/app.js and dashboard/styles.css for design changes. The generated index.html is disposable. config/settings.json contains thresholds. config/sectors.json maps themes to exact StockScan industries. Empty mappings are inactive.
+## Repository guide
 
-[Methodology](METHODOLOGY.md) describes data limits. Technical discovery precedes business quality, management execution, financial economics, valuation and thesis risk review. No composite recommendation is produced.
+- [Execution instructions](AGENTS.md) cover acquisition, input formats and render commands.
+- framework/ holds [RS methodology](framework/RS_METHODOLOGY.md) and [industry research rules](framework/SECTOR_SCAN_FRAMEWORK.md).
+- prompts/ contains the four entry points. templates/ contains scan and general research layouts.
+- scripts/ holds Python 3.11+ standard-library calculations, validation and rendering. Codex handles MCP access.
+- reports/ contains dated output pairs and the earlier [validation audit](reports/data_validation.md).
+- data/ preserves public sources and earlier normalized snapshots. config/ retains defaults. dashboard/ supplies the shared CSS and JavaScript and the previous local view. tests/ contains unit and headless browser checks.
+
+To reproduce the acceptance scan locally from archived data, run the following from this folder. The output uses today's IST date and preserves any existing pair.
+
+```powershell
+python scripts/report.py scan data/raw/20261226T0143IST "Pharma CRAMS" "Pharma Formulations" "Pharma API" Bearings "CNC Machines" --note "Archived data including same-session membership and stock histories from 0137 IST."
+```

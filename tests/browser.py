@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import shutil
+import sys
 
 dashboard = Path(__file__).resolve().parents[1]/'dashboard'
 chrome = Path(os.environ['ProgramFiles'])/'Google/Chrome/Application/chrome.exe'
@@ -15,10 +16,15 @@ function check(ok, name){ if(!ok) {document.title='FAIL '+name;throw Error(name)
 if(localStorage.getItem('expected')){
  check(watch.includes(localStorage.getItem('expected')),'watch reload')
  openTab(1)
- check(f.q==='AKUMS' && rows.length===1,'filter reload')
+ check(data.report ? rows.length===data.report.matches : f.q==='AKUMS' && rows.length===1,'filter reload')
  document.title='RESTORED'
 }else{
 check($('#asof').textContent.includes(data.day)&&$('#meta').textContent.includes(stocks.length+' companies'),'coverage')
+if(data.report){
+ check(tab===1&&rows.length===data.report.matches&&rows.every(s=>s.rs>=70&&s.cap>=1000),'report opening')
+ check(rows.every((s,i)=>!i||s.rs<=rows[i-1].rs),'opening order')
+ openTab(0)
+}
 const selected=rows[0]
 $('[data-group]').click()
 check(rows.length===selected.covered && rows.every(s=>s.industry===selected.industry),'industry')
@@ -47,7 +53,7 @@ function filter(id,value,expected){
 }
 filter('q','akuMs',s=>s.symbol==='AKUMS')
 filter('industry','Bearings',s=>s.industry==='Bearings')
-filter('theme','Pharma CRAMS / CDMO',s=>s.industry==='Pharma CRAMS')
+filter('theme',stocks.find(s=>s.industry==='Pharma CRAMS').themes[0],s=>s.industry==='Pharma CRAMS')
 filter('stage','U',s=>s.stage==null)
 for(const n of [1,2,3,4]) filter('stage',String(n),s=>s.stage===n)
 filter('positive',true,s=>s.d1>0)
@@ -84,11 +90,13 @@ blob.text().then(t=>check(t.trim().split('\\r\\n').length===2&&t.includes('"AKUM
 </script>"""
 with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
     base=Path(tmp)
-    for asset in ['app.js','styles.css']:
-        shutil.copy(dashboard/asset,base)
-    html=(dashboard/'index.html').read_text('utf8')
+    pagepath=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else dashboard/'index.html'
+    if len(sys.argv)==1:
+        for asset in ['app.js','styles.css']:
+            shutil.copy(dashboard/asset,base)
+    html=pagepath.read_text('utf8')
     (base/'check.html').write_text(html.replace('</body>',script+'</body>'),'utf8')
-    for page,marker in [(dashboard/'index.html','data-group="0"'),(base/'check.html','<title>PASS</title>'),(base/'check.html','<title>RESTORED</title>')]:
+    for page,marker in [(pagepath,'data-detail="0"' if len(sys.argv)>1 else 'data-group="0"'),(base/'check.html','<title>PASS</title>'),(base/'check.html','<title>RESTORED</title>')]:
         result=subprocess.run([str(chrome),'--headless','--disable-background-networking',
             '--host-resolver-rules=MAP * ~NOTFOUND','--proxy-server=127.0.0.1:1',
             '--user-data-dir='+str(base/'profile'),'--virtual-time-budget=3000','--dump-dom',page.as_uri()],

@@ -1,0 +1,25 @@
+## Stock screen
+
+**19 stocks match**.
+
+| companyKey | Name | Industry | Market Capitalization | Price To Earnings | Returns 1Y | Link |
+|---|---|---|---|---|---|---|
+| 446 | Schaeffler India Ltd | Bearings | 57702.63 | 44 | -2.27 | https://www.stockscans.in/company/NSE:SCHAEFFLER |
+| 2226 | Timken India Ltd | Bearings | 23699.17 | 52.27 | 2.72 | https://www.stockscans.in/company/NSE:TIMKEN |
+| 94311 | SKF India (Industrial) Ltd | Bearings | 13506.95 | 57.88 | 7.55 | https://www.stockscans.in/company/NSE:SKFINDUS |
+| 37 | SKF India Ltd | Bearings | 6774.48 | 43.50 | -23.45 | https://www.stockscans.in/company/NSE:SKFINDIA |
+| 4992 | NRB Bearings Ltd | Bearings | 4971.64 | 33.37 | 81.13 | https://www.stockscans.in/company/NSE:NRBBEARING |
+| 30245 | Rolex Rings Ltd | Bearings | 4964.65 | 28.12 | 47.61 | https://www.stockscans.in/company/NSE:ROLEXRINGS |
+| 72772 | Harsha Engineers International Ltd | Bearings | 4641.43 | 28.42 | 35.08 | https://www.stockscans.in/company/NSE:HARSHA |
+| 2896 | Menon Bearings Ltd | Bearings | 2081.89 | 40.12 | 246.19 | https://www.stockscans.in/company/NSE:MENONBE |
+| 3074 | Galaxy Bearings Ltd | Bearings | 385.10 | 52.38 | 146.29 | https://www.stockscans.in/company/BSE:GALXBRG |
+| 76613 | SKP Bearing Industries Ltd | Bearings | 265.60 | — | -8.57 | https://www.stockscans.in/company/NSE:SKP |
+| 76 | Bimetal Bearings Ltd | Bearings | 234.09 | 19.80 | 1.35 | https://www.stockscans.in/company/BSE:BIMETAL |
+| 5985 | SNL Bearings Ltd | Bearings | 150.71 | 12.80 | 11.38 | https://www.stockscans.in/company/BSE:SNL |
+| 41859 | NRB Industrial Bearings Ltd | Bearings | 70.32 | — | -1.39 | https://www.stockscans.in/company/NSE:NIBL |
+| 65431 | Vishal Bearings Ltd | Bearings | 48.56 | — | -32.85 | https://www.stockscans.in/company/BSE:VISHALBL |
+| 823 | Austin Engineering Company Ltd | Bearings | 48.01 | 12.16 | 1.66 | https://www.stockscans.in/company/BSE:AUSTENG |
+| 38610 | Benara Bearings & Pistons Ltd | Bearings | 17.97 | — | 3.57 | https://www.stockscans.in/company/BSE:BENARA |
+| 4367 | Union Bearings (India) Ltd | Bearings | — | — | — | https://www.stockscans.in/company/BSE:UNIONBE |
+| 6556 | Rushabh Precision Bearings Ltd | Bearings | — | — | — | https://www.stockscans.in/company/NSE:RUSHABEAR |
+| 1263 | Asian Bearing Ltd | Bearings | — | — | — | https://www.stockscans.in/company/BSE:ASIANBRG |

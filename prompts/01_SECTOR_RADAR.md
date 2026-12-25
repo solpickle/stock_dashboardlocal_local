@@ -1,0 +1,7 @@
+# Sector Radar
+
+Read AGENTS.md and framework/RS_METHODOLOGY.md. Follow the execution contract in AGENTS.md throughout. Resolve overrides and defaults, discover actual Codex MCP tools, verify access and retrieve only relevant public evidence. Preserve original responses and provenance, normalize and validate, calculate with the reusable scripts, and render through the designated template. Save versioned standalone HTML and normalized JSON under reports/YYYY-MM-DD/ using the IST execution date. Return both exact paths, as-of date, coverage, missing fields and connector blockers. Never invent values or access portfolios or trading tools.
+
+Read framework/SECTOR_SCAN_FRAMEWORK.md. Default to the latest completed session, minimum strength 0 and 20 industries per list. Accept overrides including research date. Use StockScan getSectorStrength across all Indian industries. Check the declared total. If capped, request each status separately and deduplicate by industry. Disclose incomplete coverage.
+
+Show two rankings by absolute strength and 1M score improvement after the minimum filter. Include name, sector, provider rank, score, change, members and all four breadth counts. Fetch named strength lists for the top five strongest industries or requested count. Rank up to three leaders per industry by provider score. Include evidence and ties. Render sector_radar via templates/research.html.

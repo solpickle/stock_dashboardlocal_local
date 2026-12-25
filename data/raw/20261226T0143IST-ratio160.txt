@@ -1,0 +1,27 @@
+| Metric | Solara Active Pharma Sciences Ltd Partly Paidup (93253) | Triochem Products Ltd (1527) |
+|---|---|---|
+| RS Score | 11.67 | — |
+| RS Score Change 1M | 10.83 | — |
+| RS Score Change 3M | -2.17 | — |
+| RS Score Change 1W | 9.00 | — |
+| RS Score Change 6M | -76.67 | — |
+| Close Price | 308.70 | 17.40 |
+| Price To Earnings | — | — |
+| Forensic Score | — | 6.50 |
+| Returns 1M | — | — |
+| Returns 3M | — | — |
+| Returns 6M | — | — |
+| Returns 1Y | -22.8% | — |
+| 52WH Distance | 39.6% | 0.0% |
+| SMA 50D | 332.82 | — |
+| SMA 200D | 386.35 | — |
+| SMA 30W | 378.72 | — |
+| Industry Returns 3M | -3.2% | -3.2% |
+| Nifty 500 Returns 1M | -0.3% | 1.7% |
+| Nifty 500 Returns 3M | 4.9% | 12.2% |
+| Nifty 500 Returns 6M | 2.3% | -2.7% |
+| Nifty 500 Returns 1Y | -0.8% | -2.5% |
+| Market Capitalization (₹ Cr) | 5.23 | 0.43 |
+| ROCE | — | 52.1% |
+| OPM | — | — |
+| Debt To Equity | — | 0.00 |
