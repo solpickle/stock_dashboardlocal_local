@@ -1,0 +1,14 @@
+{
+  "minCap": 1000,
+  "minRS": 70,
+  "leader": 90,
+  "emerging": 70,
+  "change": 15,
+  "near": 80,
+  "gap": 5,
+  "former": 80,
+  "drop": -15,
+  "stageSlope": 2,
+  "band": 5,
+  "minUniverse": 500
+}

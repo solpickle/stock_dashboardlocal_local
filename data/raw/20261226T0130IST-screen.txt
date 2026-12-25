@@ -1,0 +1,106 @@
+## Stock screen
+
+**187 stocks match** — showing the top 100 by market cap.
+
+| companyKey | Name | Industry | Market Capitalization | Price To Earnings | Returns 1Y | Link |
+|---|---|---|---|---|---|---|
+| 4325 | Sun Pharmaceutical Industries Ltd | Pharma Formulations | 511178.32 | 46.62 | 22.65 | https://www.stockscans.in/company/NSE:SUNPHARMA |
+| 12030 | Hindustan Aeronautics Ltd | Aerospace and Defence Equipment | 379730.45 | 39.61 | 28.42 | https://www.stockscans.in/company/NSE:HAL |
+| 21188 | Divis Laboratories Ltd | Pharma CRAMS | 343224.33 | 102.02 | 99.01 | https://www.stockscans.in/company/NSE:DIVISLAB |
+| 2298 | Bharat Electronics Ltd | Aerospace and Defence Equipment | 301455.28 | 47.13 | 3.10 | https://www.stockscans.in/company/NSE:BEL |
+| 3616 | Torrent Pharmaceuticals Ltd | Pharma Formulations | 194558.16 | 86.40 | 33.40 | https://www.stockscans.in/company/NSE:TORNTPHARM |
+| 45955 | Laurus Labs Ltd | Pharma CRAMS | 157555.04 | 117.49 | 168.81 | https://www.stockscans.in/company/NSE:LAURUSLABS |
+| 20883 | Zydus Lifesciences Ltd | Pharma Formulations | 130692.95 | 31.31 | 42.75 | https://www.stockscans.in/company/NSE:ZYDUSLIFE |
+| 114 | Cipla Ltd | Pharma Formulations | 124140.68 | 42.84 | 2.69 | https://www.stockscans.in/company/NSE:CIPLA |
+| 38451 | Mankind Pharma Ltd | Pharma Formulations | 116076.47 | 51.72 | 28.12 | https://www.stockscans.in/company/NSE:MANKIND |
+| 815 | Dr Reddys Laboratories Ltd | Pharma Formulations | 111053.10 | 39.56 | 5.03 | https://www.stockscans.in/company/NSE:DRREDDY |
+| 4666 | Aurobindo Pharma Ltd | Pharma Formulations | 110961.63 | 27.97 | 59.20 | https://www.stockscans.in/company/NSE:AUROPHARMA |
+| 3026 | Lupin Ltd | Pharma Formulations | 97084.70 | 18.18 | 0.75 | https://www.stockscans.in/company/NSE:LUPIN |
+| 20600 | Glenmark Pharmaceuticals Ltd | Pharma Formulations | 92930.94 | 64.02 | 63 | https://www.stockscans.in/company/NSE:GLENMARK |
+| 14801 | Biocon Ltd | Pharma Formulations | 68267.89 | 140.10 | 5.16 | https://www.stockscans.in/company/NSE:BIOCON |
+| 19299 | Alkem Laboratories Ltd | Pharma Formulations | 63076.52 | 30.51 | -5.22 | https://www.stockscans.in/company/NSE:ALKEM |
+| 33976 | Anthem Biosciences Ltd | Pharma CRAMS | 60199.41 | 97.91 | 59.93 | https://www.stockscans.in/company/NSE:ANTHEM |
+| 446 | Schaeffler India Ltd | Bearings | 57702.63 | 44 | -2.27 | https://www.stockscans.in/company/NSE:SCHAEFFLER |
+| 14546 | Gland Pharma Ltd | Pharma Formulations | 55479.56 | 44.84 | 103.76 | https://www.stockscans.in/company/NSE:GLAND |
+| 68121 | Sai Life Sciences Ltd | Pharma CRAMS | 47843.42 | 126.51 | 149.87 | https://www.stockscans.in/company/NSE:SAILIFE |
+| 3617 | Ipca Laboratories Ltd | Pharma Formulations | 45473.94 | 31.56 | 26.70 | https://www.stockscans.in/company/NSE:IPCALAB |
+| 16966 | Emcure Pharmaceuticals Ltd | Pharma Formulations | 42420.72 | 38.77 | 58.44 | https://www.stockscans.in/company/NSE:EMCURE |
+| 13504 | Ajanta Pharma Ltd | Pharma Formulations | 41396.43 | 32.77 | 21.15 | https://www.stockscans.in/company/NSE:AJANTPHARM |
+| 17540 | Bharat Dynamics Ltd | Aerospace and Defence Equipment | 41047.67 | 84.01 | -24.40 | https://www.stockscans.in/company/NSE:BDL |
+| 73056 | Acutaas Chemicals Ltd | Pharma CRAMS | 37169.49 | 84.64 | 174.60 | https://www.stockscans.in/company/NSE:ACUTAAS |
+| 8021 | Wockhardt Ltd | Pharma Formulations | 37130.78 | 90.52 | 59 | https://www.stockscans.in/company/NSE:WOCKPHARMA |
+| 76066 | Piramal Pharma Ltd | Pharma CRAMS | 36107.49 | — | 52.96 | https://www.stockscans.in/company/NSE:PPLPHARMA |
+| 34163 | Rubicon Research Ltd | Pharma Formulations | 34762.60 | 106.32 | 209.95 | https://www.stockscans.in/company/NSE:RUBICON |
+| 3800 | Neuland Laboratories Ltd | Pharma CRAMS | 30374.76 | 67.12 | 56.93 | https://www.stockscans.in/company/NSE:NEULANDLAB |
+| 39972 | Data Patterns (India) Ltd | Aerospace and Defence Equipment | 29254.98 | 121.55 | 95.55 | https://www.stockscans.in/company/NSE:DATAPATTNS |
+| 35435 | Jyoti CNC Automation Ltd | CNC Machines | 26431.11 | 85.64 | 17.32 | https://www.stockscans.in/company/NSE:JYOTICNC |
+| 2226 | Timken India Ltd | Bearings | 23699.17 | 52.27 | 2.72 | https://www.stockscans.in/company/NSE:TIMKEN |
+| 40294 | Alembic Pharmaceuticals Ltd | Pharma Formulations | 23115.82 | 27.40 | 37.19 | https://www.stockscans.in/company/NSE:APLLTD |
+| 12632 | Granules India Ltd | Pharma Formulations | 23038.98 | 29.22 | 37.92 | https://www.stockscans.in/company/NSE:GRANULES |
+| 74679 | Cohance Lifesciences Ltd | Pharma API | 23001.38 | 484.80 | 12.11 | https://www.stockscans.in/company/NSE:COHANCE |
+| 34242 | MTAR Technologies Ltd | Aerospace and Defence Equipment | 22659.05 | 169.77 | 200.59 | https://www.stockscans.in/company/NSE:MTARTECH |
+| 2294 | BEML Ltd | Aerospace and Defence Equipment | 19851.93 | 142.38 | 27.60 | https://www.stockscans.in/company/NSE:BEML |
+| 592 | Jubilant Pharmova Ltd | Pharma Formulations | 18689.25 | 70.64 | 10.01 | https://www.stockscans.in/company/NSE:JUBLPHARMA |
+| 5031 | Shilpa Medicare Ltd | Pharma API | 18682.95 | 56.19 | 199.64 | https://www.stockscans.in/company/NSE:SHILPAMED |
+| 75599 | Alivus Life Sciences Ltd | Pharma API | 18446.62 | 27.50 | 65.80 | https://www.stockscans.in/company/NSE:ALIVUS |
+| 4472 | Astra Microwave Products Ltd | Aerospace and Defence Equipment | 18349.47 | 83.11 | 95.05 | https://www.stockscans.in/company/NSE:ASTRAMICRO |
+| 66197 | ERIS Lifesciences Ltd | Pharma Formulations | 18219.15 | 25.52 | -15 | https://www.stockscans.in/company/NSE:ERIS |
+| 25767 | Syngene International Ltd | Pharma CRAMS | 18068.23 | 96.67 | -31.45 | https://www.stockscans.in/company/NSE:SYNGENE |
+| 8034 | Sigma Advanced System Ltd | Aerospace and Defence Equipment | 17990.07 | 80.61 | 368.24 | https://www.stockscans.in/company/NSE:SIGMAADV |
+| 92237 | Azad Engineering Ltd | Aerospace and Defence Equipment | 17984.72 | 131.17 | 68.16 | https://www.stockscans.in/company/NSE:AZAD |
+| 21203 | Zen Technologies Ltd | Aerospace and Defence Equipment | 17117.25 | 81.02 | 36.23 | https://www.stockscans.in/company/NSE:ZENTEC |
+| 4684 | Natco Pharma Ltd | Pharma Formulations | 16934.20 | 18.81 | -5.78 | https://www.stockscans.in/company/NSE:NATCOPHARM |
+| 71174 | Corona Remedies Ltd | Pharma Formulations | 15981.13 | 77.19 | 93.89 | https://www.stockscans.in/company/NSE:CORONA |
+| 34784 | Aequs Ltd | Aerospace and Defence Equipment | 15768.02 | — | 68.38 | https://www.stockscans.in/company/NSE:AEQUS |
+| 71623 | Apollo Micro Systems Ltd | Aerospace and Defence Equipment | 15371.21 | 107.44 | 57.28 | https://www.stockscans.in/company/NSE:APOLLO |
+| 89433 | OneSource Specialty Pharma Ltd | Pharma CRAMS | 15197.77 | — | -23.08 | https://www.stockscans.in/company/NSE:ONESOURCE |
+| 34484 | Akums Drugs & Pharmaceuticals Ltd | Pharma Formulations | 15122.41 | 40.44 | 115.28 | https://www.stockscans.in/company/NSE:AKUMS |
+| 4464 | Caplin Point Laboratories Ltd | Pharma Formulations | 14928.70 | 21.67 | -0.31 | https://www.stockscans.in/company/NSE:CAPLIPOINT |
+| 94311 | SKF India (Industrial) Ltd | Bearings | 13506.95 | 57.88 | 7.55 | https://www.stockscans.in/company/NSE:SKFINDUS |
+| 3285 | Marksans Pharma Ltd | Pharma Formulations | 12810.26 | 22.87 | 55.11 | https://www.stockscans.in/company/NSE:MARKSANS |
+| 75439 | Paras Defence and Space Technologies Ltd | Aerospace and Defence Equipment | 12708.62 | 122.06 | 135.06 | https://www.stockscans.in/company/NSE:PARAS |
+| 72610 | Concord Biotech Ltd | Pharma API | 11777.69 | 42.13 | -16.46 | https://www.stockscans.in/company/NSE:CONCORDBIO |
+| 36114 | Symbiotec Pharmalab Ltd | Pharma API | 11681.12 | 86.20 | — | https://www.stockscans.in/company/NSE:SYMBIOTEC |
+| 75909 | Aarti Pharmalabs Ltd | Pharma API | 11023.04 | 42.94 | 59.99 | https://www.stockscans.in/company/NSE:AARTIPHARM |
+| 651 | Dynamatic Technologies Ltd | Aerospace and Defence Equipment | 10022.81 | 162.71 | 52.59 | https://www.stockscans.in/company/NSE:DYNAMATECH |
+| 77761 | Blue Jet Healthcare Ltd | Pharma CRAMS | 9142.96 | 30.19 | -10.30 | https://www.stockscans.in/company/NSE:BLUEJET |
+| 16996 | Strides Pharma Science Ltd | Pharma Formulations | 8876.49 | 14.39 | 2.63 | https://www.stockscans.in/company/NSE:STAR |
+| 4916 | Suven Life Sciences Ltd | Pharma Formulations | 8270.61 | — | 74.63 | https://www.stockscans.in/company/NSE:SUVEN |
+| 79 | Bliss GVS Pharma Ltd | Pharma Formulations | 7953.53 | 49.11 | 324.91 | https://www.stockscans.in/company/NSE:BLISSGVS |
+| 21304 | AXISCADES Technologies Ltd | Aerospace and Defence Equipment | 7447.16 | 122.40 | 29.41 | https://www.stockscans.in/company/NSE:AXISCADES |
+| 14133 | Mishra Dhatu Nigam Ltd | Aerospace and Defence Equipment | 7379.32 | 49.18 | 26.51 | https://www.stockscans.in/company/NSE:MIDHANI |
+| 37 | SKF India Ltd | Bearings | 6774.48 | 43.50 | -23.45 | https://www.stockscans.in/company/NSE:SKFINDIA |
+| 78328 | Rossell Techsys Ltd | Aerospace and Defence Equipment | 6734.65 | 212.23 | 163.62 | https://www.stockscans.in/company/NSE:ROSSTECH |
+| 3135 | Orchid Pharma Ltd | Pharma API | 6483.17 | 151.84 | 40.16 | https://www.stockscans.in/company/NSE:ORCHPHARMA |
+| 14482 | FDC Ltd | Pharma Formulations | 5619.97 | 18.21 | -14.37 | https://www.stockscans.in/company/NSE:FDC |
+| 74713 | Innova Captab Ltd | Pharma CRAMS | 5508.76 | 33.04 | 34.65 | https://www.stockscans.in/company/NSE:INNOVACAP |
+| 75656 | Supriya Lifescience Ltd | Pharma API | 5305.02 | 29.95 | -12.85 | https://www.stockscans.in/company/NSE:SUPRIYA |
+| 93477 | Senores Pharmaceuticals Ltd | Pharma Formulations | 5233.99 | 37.01 | 39.21 | https://www.stockscans.in/company/NSE:SENORES |
+| 4992 | NRB Bearings Ltd | Bearings | 4971.64 | 33.37 | 81.13 | https://www.stockscans.in/company/NSE:NRBBEARING |
+| 30245 | Rolex Rings Ltd | Bearings | 4964.65 | 28.12 | 47.61 | https://www.stockscans.in/company/NSE:ROLEXRINGS |
+| 2975 | Aarti Drugs Ltd | Pharma API | 4924.02 | 21.54 | 27.84 | https://www.stockscans.in/company/NSE:AARTIDRUGS |
+| 25807 | SMS Pharmaceuticals Ltd | Pharma API | 4735.98 | 39.94 | 62.24 | https://www.stockscans.in/company/NSE:SMSPHARMA |
+| 72772 | Harsha Engineers International Ltd | Bearings | 4641.43 | 28.42 | 35.08 | https://www.stockscans.in/company/NSE:HARSHA |
+| 1973 | IOL Chemicals & Pharmaceuticals Ltd | Pharma API | 4551.14 | 22.41 | 86.90 | https://www.stockscans.in/company/NSE:IOLCP |
+| 78688 | Ideaforge Technology Ltd | Aerospace and Defence Equipment | 4534.28 | 135.40 | 88.40 | https://www.stockscans.in/company/NSE:IDEAFORGE |
+| 216 | Gujarat Themis Biosyn Ltd | Pharma API | 4480.32 | 209.16 | -26.18 | https://www.stockscans.in/company/BSE:GUJTHEM |
+| 2685 | Morepen Laboratories Ltd | Pharma API | 4241.71 | 22.57 | 86.08 | https://www.stockscans.in/company/NSE:MOREPENLAB |
+| 29175 | RPG Life Sciences Ltd | Pharma Formulations | 4142.86 | 37.38 | 6.49 | https://www.stockscans.in/company/NSE:RPGLIFE |
+| 68403 | Kwality Pharmaceuticals Ltd | Pharma Formulations | 4132.89 | 43.09 | 242.86 | https://www.stockscans.in/company/BSE:KPL |
+| 2285 | Gufic BioSciences Ltd | Pharma Formulations | 4106.57 | 51.32 | 19.68 | https://www.stockscans.in/company/NSE:GUFICBIO |
+| 20881 | Avantel Ltd | Aerospace and Defence Equipment | 3843.40 | 176.15 | -10.59 | https://www.stockscans.in/company/NSE:AVANTEL |
+| 70281 | Solara Active Pharma Sciences Ltd | Pharma API | 3694.27 | 99.33 | 36.29 | https://www.stockscans.in/company/NSE:SOLARA |
+| 305 | Jaykay Enterprises Ltd | Aerospace and Defence Equipment | 3170.30 | 14.51 | 5.95 | https://www.stockscans.in/company/BSE:JAYKAY |
+| 5269 | Fredun Pharmaceuticals Ltd | Pharma Formulations | 2954.78 | 51.70 | 202.78 | https://www.stockscans.in/company/BSE:FREDUN |
+| 4401 | Hikal Ltd | Pharma CRAMS | 2905.46 | — | -1.05 | https://www.stockscans.in/company/NSE:HIKAL |
+| 7927 | Ind-Swift Laboratories Ltd | Pharma Formulations | 2681.77 | 31.10 | 230.25 | https://www.stockscans.in/company/NSE:INDSWFTLAB |
+| 71778 | Macpower CNC Machines Ltd | CNC Machines | 2412 | 56.10 | 135.43 | https://www.stockscans.in/company/NSE:MACPOWER |
+| 12579 | Indoco Remedies Ltd | Pharma Formulations | 2311.56 | 73 | 6.71 | https://www.stockscans.in/company/NSE:INDOCO |
+| 2896 | Menon Bearings Ltd | Bearings | 2081.89 | 40.12 | 246.19 | https://www.stockscans.in/company/NSE:MENONBE |
+| 71606 | Beta Drugs Ltd | Pharma Formulations | 2000.16 | 36.93 | 13.09 | https://www.stockscans.in/company/NSE:BETA |
+| 3882 | Bharat Parenterals Ltd | Pharma Formulations | 1967.38 | — | 106.27 | https://www.stockscans.in/company/BSE:BPLPHARMA |
+| 95970 | Sai Parenterals Ltd | Pharma Formulations | 1961.34 | 74.36 | — | https://www.stockscans.in/company/NSE:SAIPARENT |
+| 88617 | Vinyas Innovative Technologies Ltd | Aerospace and Defence Equipment | 1942.68 | 54.27 | 30.43 | https://www.stockscans.in/company/NSE:VINYAS |
+| 36133 | Windlas Biotech Ltd | Pharma CRAMS | 1911.88 | 29.24 | 14.70 | https://www.stockscans.in/company/NSE:WINDLAS |
+| 1181 | Sika Interplant Systems Ltd | Aerospace and Defence Equipment | 1882.53 | 54.85 | -1.56 | https://www.stockscans.in/company/BSE:SIKA |
+| 43224 | NIBE Ltd | Aerospace and Defence Equipment | 1710.62 | 961.11 | -4.65 | https://www.stockscans.in/company/BSE:NIBE |

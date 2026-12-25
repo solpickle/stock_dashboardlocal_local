@@ -1,0 +1,212 @@
+## Industry strength — StockScans Market Scans (as of 2026-12-24)
+
+Universe: Outperforming 19 · Accumulating 34 · Consolidating 33 · Underperforming 165 (of 251 industries)
+
+| Rank | Industry | Sector | Score | Status | 1M Change | Companies | Out / Acc / Con / Under |
+|---|---|---|---|---|---|---|---|
+| 1 | Glass lining Equipment | Glass and Glass Products | 95.8 | Outperforming | +49.7 | 3 | 3 / 0 / 0 / 0 |
+| 2 | Castings Steel and Alloy | Castings Forgings and Fasteners | 91.3 | Outperforming | +33.1 | 3 | 3 / 0 / 0 / 0 |
+| 3 | Shipping Proxy | Aerospace and Defence | 89.4 | Outperforming | +22.2 | 3 | 2 / 0 / 1 / 0 |
+| 4 | CCTV Camera | Consumer Durables | 81.9 | Outperforming | +9.8 | 2 | 2 / 0 / 0 / 0 |
+| 5 | Textiles | Leather | 81.5 | Outperforming | +28.3 | 2 | 2 / 0 / 0 / 0 |
+| 6 | Graphite Electrode | Capital Goods Non Electrical Equipment | 79.8 | Outperforming | — | 2 | 1 / 0 / 1 / 0 |
+| 7 | Exchanges | Financial Services | 79.7 | Outperforming | +1.0 | 4 | 3 / 0 / 0 / 1 |
+| 8 | Textiles Home Textile | Textiles | 78.2 | Outperforming | -2.4 | 5 | 2 / 1 / 2 / 0 |
+| 9 | Finance Capital Markets Wealth Management | Finance | 77.5 | Outperforming | -7.4 | 4 | 3 / 0 / 0 / 1 |
+| 10 | Aerospace and Defence Equipment | Aerospace and Defence | 76.3 | Outperforming | +40.0 | 24 | 13 / 3 / 3 / 5 |
+| 11 | Chemicals Fluorine | Chemicals | 76.1 | Outperforming | -8.3 | 3 | 2 / 0 / 0 / 1 |
+| 12 | Industrial Explosives | Aerospace and Defence | 75.0 | Outperforming | +11.1 | 4 | 1 / 0 / 2 / 1 |
+| 13 | CNC Machines | Capital Goods Electrical Equipment | 74.6 | Outperforming | +8.4 | 3 | 2 / 1 / 0 / 0 |
+| 14 | Engineering Light General | Aerospace and Defence | 73.6 | Outperforming | +50.8 | 5 | 3 / 0 / 0 / 2 |
+| 15 | Bearings | Auto Ancillaries | 72.1 | Outperforming | +20.7 | 8 | 4 / 2 / 1 / 1 |
+| 16 | New age Platform E Retail | E Commerce and App based Aggregator | 72.0 | Outperforming | -1.6 | 7 | 4 / 0 / 1 / 2 |
+| 17 | Pharma CRAMS | Pharmaceuticals | 71.8 | Outperforming | +2.6 | 14 | 8 / 0 / 1 / 5 |
+| 18 | Pharma Formulations | Healthcare | 70.8 | Outperforming | +9.7 | 47 | 21 / 7 / 5 / 14 |
+| 19 | Hospitals | Healthcare | 70.5 | Outperforming | -2.0 | 19 | 9 / 3 / 3 / 3 |
+| 20 | Medical Equipment | E Commerce and App based Aggregator | 69.8 | Consolidating | +3.0 | 6 | 2 / 1 / 0 / 2 |
+| 21 | E Commerce Platform Food | E Commerce and App based Aggregator | 69.1 | Consolidating | +39.9 | 2 | 1 / 1 / 0 / 0 |
+| 22 | Computer Hardware | IT Hardware | 67.3 | Accumulating | +7.9 | 3 | 1 / 1 / 0 / 1 |
+| 23 | Engines | Auto Ancillaries | 67.3 | Consolidating | +3.8 | 3 | 1 / 1 / 0 / 1 |
+| 24 | Electrical Equipment and HVDC | Capital Goods Electrical Equipment | 67.2 | Consolidating | +15.1 | 6 | 3 / 1 / 0 / 2 |
+| 25 | Diversified Auto Components | Auto Ancillaries | 67.1 | Consolidating | +0.6 | 20 | 10 / 2 / 1 / 7 |
+| 26 | Capital Goods EPC and Cranes | Capital Goods Non Electrical Equipment | 65.2 | Consolidating | +8.2 | 4 | 2 / 0 / 0 / 2 |
+| 27 | Pharma API | Pharmaceuticals | 64.1 | Consolidating | +18.1 | 18 | 9 / 1 / 1 / 7 |
+| 28 | Capital Markets RTA | Financial Services | 64.1 | Consolidating | +8.9 | 2 | 1 / 1 / 0 / 0 |
+| 29 | Services Others | Healthcare | 63.5 | Accumulating | +38.9 | 7 | 3 / 0 / 1 / 3 |
+| 30 | Engineering Heavy General | Aerospace and Defence | 63.3 | Accumulating | +30.8 | 3 | 2 / 1 / 0 / 0 |
+| 31 | Castings Forgings and Fasteners | Auto Ancillaries | 63.1 | Consolidating | -0.9 | 18 | 6 / 3 / 1 / 8 |
+| 32 | Realty Commercial | Infrastructure Developers and Operators | 62.7 | Consolidating | -18.2 | 3 | 2 / 1 / 0 / 0 |
+| 33 | Engineering R and D | Engineering | 61.9 | Consolidating | +12.5 | 8 | 3 / 1 / 2 / 2 |
+| 34 | Pharma Others | Diversified | 61.5 | Consolidating | +1.5 | 7 | 2 / 0 / 1 / 3 |
+| 35 | EMS | Aerospace and Defence | 60.1 | Accumulating | +21.1 | 12 | 5 / 0 / 1 / 6 |
+| 36 | FMCG Shrimp | FMCG | 59.9 | Accumulating | +56.4 | 2 | 0 / 1 / 1 / 0 |
+| 37 | Textiles Readymade Apparel | Readymade Garments and Apparel | 56.6 | Accumulating | +8.3 | 23 | 8 / 1 / 2 / 12 |
+| 38 | Auto Lighting | Auto Ancillaries | 55.0 | Consolidating | -21.5 | 2 | 0 / 1 / 1 / 0 |
+| 39 | Packaging Films | Packaging | 53.4 | Accumulating | -17.1 | 3 | 1 / 0 / 0 / 2 |
+| 40 | Auto Wheels | Auto Ancillaries | 52.5 | Consolidating | -20.3 | 3 | 0 / 0 / 2 / 0 |
+| 41 | FMCG Dairy Products | FMCG | 50.3 | Consolidating | -15.0 | 8 | 2 / 1 / 1 / 3 |
+| 42 | Realty National | Realty | 50.3 | Consolidating | -13.6 | 7 | 1 / 1 / 3 / 2 |
+| 43 | Finance and Investments Others | Finance | 50.2 | Accumulating | -9.1 | 25 | 4 / 0 / 3 / 17 |
+| 44 | Electronics Power Devices and Equipment | Consumer Durables | 50.1 | Accumulating | +5.3 | 2 | 1 / 0 / 0 / 1 |
+| 45 | E Commerce Platform Travel | E Commerce and App based Aggregator | 50.0 | Accumulating | -6.8 | 4 | 0 / 2 / 1 / 1 |
+| 46 | Hotels | Hotels and Restaurants | 49.8 | Accumulating | -12.6 | 19 | 4 / 1 / 3 / 8 |
+| 47 | Pharma Integrated | Pharmaceuticals | 49.7 | Consolidating | -27.1 | 2 | 0 / 0 / 1 / 1 |
+| 48 | NBFC Others | Finance | 49.6 | Consolidating | -22.8 | 5 | 1 / 1 / 1 / 2 |
+| 49 | Music Licensing | Entertainment | 49.6 | Consolidating | -42.7 | 2 | 0 / 0 / 2 / 0 |
+| 50 | Shunt Resistors | Capital Goods Electrical Equipment | 49.4 | Consolidating | -20.3 | 2 | 0 / 0 / 2 / 0 |
+| 51 | Aluminium Proxies | Aluminium | 48.6 | Accumulating | +19.1 | 3 | 1 / 0 / 0 / 2 |
+| 52 | Mattress | Consumer Durables | 48.0 | Accumulating | +25.9 | 2 | 1 / 0 / 0 / 1 |
+| 53 | Watches | Consumer Durables | 47.1 | Consolidating | -38.5 | 3 | 0 / 0 / 2 / 1 |
+| 54 | Lab Grown Diamonds | Diamond Gems and Jewellery | 47.0 | Consolidating | -7.2 | 3 | 1 / 0 / 0 / 2 |
+| 55 | IT Services | E Commerce and App based Aggregator | 46.6 | Accumulating | -0.7 | 54 | 11 / 0 / 10 / 32 |
+| 56 | FMCG Animal and Poultry | FMCG | 46.5 | Consolidating | -9.6 | 4 | 1 / 1 / 0 / 2 |
+| 57 | Auto Two Wheeler Parts | Auto Ancillaries | 44.6 | Accumulating | +6.3 | 4 | 1 / 0 / 1 / 2 |
+| 58 | Contraceptives and Protectives | FMCG | 44.4 | Consolidating | -29.3 | 2 | 1 / 0 / 0 / 1 |
+| 59 | Textile Machinery | Engineering | 44.3 | Accumulating | +23.2 | 2 | 1 / 0 / 0 / 1 |
+| 60 | Textiles Spinning | Readymade Garments and Apparel | 44.2 | Consolidating | -24.6 | 13 | 5 / 0 / 1 / 6 |
+| 61 | Retail Departmental Stores | Retail | 44.2 | Accumulating | +2.6 | 3 | 1 / 0 / 0 / 1 |
+| 62 | Real Estate Investment Trusts | Real Estate Investment Trusts | 43.4 | Accumulating | +9.7 | 4 | 1 / 1 / 0 / 2 |
+| 63 | Auto Two and Three Wheelers | Automobile | 43.3 | Accumulating | -25.9 | 7 | 2 / 0 / 1 / 4 |
+| 64 | E Commerce Platform Utility | E Commerce and App based Aggregator | 42.5 | Consolidating | -8.4 | 10 | 2 / 0 / 3 / 5 |
+| 65 | Opalware | Consumer Durables | 42.1 | Consolidating | -26.5 | 3 | 1 / 0 / 0 / 2 |
+| 66 | Compressors | Capital Goods Non Electrical Equipment | 41.8 | Accumulating | +33.0 | 4 | 0 / 1 / 1 / 1 |
+| 67 | Auto Axles | Auto Ancillaries | 41.4 | Accumulating | -16.4 | 2 | 1 / 0 / 0 / 1 |
+| 68 | Finance Holding Company | Chemicals | 40.8 | Accumulating | +2.6 | 21 | 4 / 2 / 1 / 12 |
+| 69 | Food Processing Rice | FMCG | 40.7 | Consolidating | -31.2 | 5 | 1 / 0 / 1 / 3 |
+| 70 | Printing and Stationery | Printing and Stationery | 40.7 | Accumulating | +15.5 | 4 | 1 / 1 / 0 / 2 |
+| 71 | Refractories | Refractories | 40.2 | Consolidating | -22.7 | 6 | 1 / 0 / 2 / 3 |
+| 72 | FMCG Snacks | FMCG | 40.1 | Accumulating | +8.7 | 3 | 0 / 2 / 0 / 1 |
+| 73 | Travel Bags | Plastic Products | 39.4 | Accumulating | +10.7 | 2 | 1 / 0 / 0 / 1 |
+| 74 | Auto Engine Parts | Auto Ancillaries | 38.8 | Consolidating | -13.3 | 4 | 1 / 0 / 1 / 2 |
+| 75 | Stainless Steel | Capital Goods Non Electrical Equipment | 35.9 | Consolidating | -22.7 | 4 | 0 / 1 / 1 / 2 |
+| 76 | Electric Equipment General | Capital Goods Electrical Equipment | 35.5 | Accumulating | +11.6 | 11 | 3 / 0 / 2 / 6 |
+| 77 | Plastics Others | Plastic Products | 34.6 | Accumulating | +7.3 | 2 | 1 / 0 / 0 / 1 |
+| 78 | IT Enabled Services | IT Software | 34.0 | Accumulating | +17.2 | 11 | 3 / 2 / 0 / 6 |
+| 79 | Infra and Real Estate Investment Trust | Infrastructure Investment Trusts | 33.9 | Accumulating | +5.0 | 14 | 2 / 1 / 1 / 5 |
+| 80 | Tyres and Tubes | Tyres | 32.5 | Accumulating | -23.9 | 7 | 1 / 1 / 2 / 3 |
+| 81 | PSU Banks | Banks | 32.3 | Consolidating | -48.2 | 13 | 1 / 0 / 7 / 5 |
+| 82 | Private Banks | Banks | 32.1 | Consolidating | -49.4 | 19 | 4 / 1 / 3 / 11 |
+| 83 | Chemicals Organic | Chemicals | 31.7 | Accumulating | +9.5 | 17 | 4 / 2 / 1 / 9 |
+| 84 | Chemicals Inorganic | Chemicals | 30.8 | Accumulating | +12.7 | 7 | 1 / 2 / 1 / 3 |
+| 85 | Hospitals and Medical Services | Healthcare | 30.7 | Accumulating | +7.2 | 5 | 2 / 1 / 0 / 2 |
+| 86 | Plastics Plastic and Plastic Products | Chemicals | 30.4 | Accumulating | +7.2 | 7 | 1 / 1 / 0 / 5 |
+| 87 | Diagnostic Services | Healthcare | 29.9 | Underperforming | -2.3 | 9 | 1 / 2 / 2 / 4 |
+| 88 | Auto Bus and LCVs | Auto Ancillaries | 29.9 | Underperforming | +2.3 | 4 | 1 / 0 / 0 / 3 |
+| 89 | Technology Distribution | IT Hardware | 28.7 | Underperforming | -30.7 | 5 | 1 / 0 / 1 / 3 |
+| 90 | Pharma Distribution | Pharmaceuticals | 28.6 | Underperforming | -32.9 | 4 | 0 / 0 / 2 / 2 |
+| 91 | Realty Construction and Contracting | Air Transport Service | 28.5 | Underperforming | -29.0 | 22 | 2 / 0 / 7 / 13 |
+| 92 | Trading | Capital Goods Electrical Equipment | 28.2 | Underperforming | +6.0 | 31 | 5 / 4 / 4 / 17 |
+| 93 | Cylinder | Packaging | 27.3 | Underperforming | -18.2 | 2 | 1 / 0 / 0 / 1 |
+| 94 | Retail Electronics | Retail | 26.5 | Underperforming | +22.6 | 3 | 0 / 0 / 1 / 2 |
+| 95 | Welding Equipment | Capital Goods Non Electrical Equipment | 25.9 | Underperforming | +0.2 | 3 | 1 / 0 / 0 / 2 |
+| 96 | Shipping | Miscellaneous | 25.4 | Underperforming | -20.7 | 5 | 1 / 0 / 1 / 3 |
+| 97 | Credit Rating Agencies | Credit Rating Agencies | 24.7 | Underperforming | +19.4 | 3 | 0 / 1 / 0 / 2 |
+| 98 | Auto Batteries | Auto Ancillaries | 24.4 | Underperforming | -16.7 | 2 | 0 / 1 / 0 / 1 |
+| 99 | FMCG Processing Other | FMCG | 24.2 | Underperforming | +15.9 | 2 | 0 / 1 / 0 / 1 |
+| 100 | Data Centre | Infrastructure Developers and Operators | 24.2 | Underperforming | +8.4 | 5 | 1 / 2 / 0 / 2 |
+| 101 | Pharma MNC Bulk Drugs | Pharmaceuticals | 23.7 | Underperforming | +3.0 | 8 | 0 / 3 / 2 / 2 |
+| 102 | Pumps | Capital Goods Non Electrical Equipment | 23.6 | Underperforming | +5.2 | 4 | 1 / 0 / 0 / 3 |
+| 103 | Facility Management | Diversified | 23.5 | Underperforming | -6.5 | 4 | 0 / 1 / 1 / 2 |
+| 104 | Building Materials Paints | Paints and Varnish | 23.3 | Underperforming | +2.0 | 7 | 2 / 0 / 1 / 4 |
+| 105 | Railways Kavach and Springs | Auto Ancillaries | 23.2 | Underperforming | -16.3 | 4 | 1 / 0 / 1 / 2 |
+| 106 | Power Generation and Supply | Power Generation and Distribution | 22.1 | Underperforming | -16.1 | 2 | 0 / 0 / 1 / 1 |
+| 107 | Steel Sponge Iron | Steel | 21.9 | Underperforming | -40.4 | 2 | 0 / 0 / 1 / 1 |
+| 108 | Auto Four Wheelers | Automobile | 21.8 | Underperforming | -38.6 | 4 | 1 / 0 / 1 / 2 |
+| 109 | Pharma Animal | Pharmaceuticals | 21.3 | Underperforming | -28.6 | 3 | 1 / 0 / 0 / 2 |
+| 110 | Finance Non Life Insurance | Insurance | 21.1 | Underperforming | -12.7 | 4 | 1 / 0 / 1 / 2 |
+| 111 | Telecommunications Equipment | Telecom Equipment and Infra Services | 21.0 | Underperforming | +0.7 | 3 | 1 / 0 / 0 / 2 |
+| 112 | Seeds and Tissue Culture and Bio Technology | FMCG | 20.8 | Underperforming | -3.4 | 2 | 0 / 1 / 0 / 1 |
+| 113 | FMCG Contract Mfg | FMCG | 20.7 | Underperforming | -5.3 | 4 | 0 / 0 / 1 / 3 |
+| 114 | Construction Factories and Offices and Commercial | Construction | 20.5 | Underperforming | -32.4 | 3 | 0 / 0 / 1 / 1 |
+| 115 | Engineering General | Capital Goods Non Electrical Equipment | 20.5 | Underperforming | +19.8 | 2 | 0 / 0 / 0 / 2 |
+| 116 | Finance Capital Markets Brokers | Finance | 19.9 | Underperforming | -13.7 | 12 | 3 / 0 / 1 / 8 |
+| 117 | Infrastructure Investment Trusts | Infrastructure Investment Trusts | 19.9 | Underperforming | -12.7 | 9 | 1 / 1 / 0 / 4 |
+| 118 | Specialty Chemicals | Chemicals | 19.6 | Underperforming | -1.9 | 34 | 5 / 4 / 4 / 21 |
+| 119 | Water Treatment | Capital Goods Non Electrical Equipment | 19.2 | Underperforming | -1.8 | 4 | 1 / 1 / 0 / 2 |
+| 120 | Fertilisers | Chemicals | 19.1 | Underperforming | -19.9 | 14 | 4 / 1 / 1 / 8 |
+| 121 | Refineries | Refineries | 18.9 | Underperforming | -47.8 | 7 | 2 / 0 / 0 / 5 |
+| 122 | Realty Regional | Realty | 18.5 | Underperforming | -35.1 | 8 | 0 / 1 / 2 / 5 |
+| 123 | Infra Engineering General | Capital Goods Electrical Equipment | 18.1 | Underperforming | -17.0 | 7 | 1 / 0 / 2 / 4 |
+| 124 | Air Transport Service | Air Transport Service | 17.6 | Underperforming | -41.9 | 3 | 0 / 0 / 1 / 1 |
+| 125 | Capital Goods Gensets and Turbines | Capital Goods Electrical Equipment | 17.6 | Underperforming | +12.9 | 3 | 0 / 1 / 0 / 2 |
+| 126 | FMCG Personal Care | FMCG | 17.3 | Underperforming | -25.0 | 11 | 2 / 2 / 1 / 6 |
+| 127 | Logistics | E Commerce and App based Aggregator | 17.2 | Underperforming | +3.4 | 17 | 2 / 1 / 2 / 11 |
+| 128 | Sugar | Chemicals | 17.1 | Underperforming | +7.0 | 18 | 2 / 1 / 5 / 10 |
+| 129 | Finance Insurance | Finance | 16.9 | Underperforming | -18.8 | 8 | 0 / 2 / 1 / 4 |
+| 130 | Agricultural Processing Maize | FMCG | 16.7 | Underperforming | +9.3 | 2 | 0 / 0 / 0 / 2 |
+| 131 | Power Transmission and Equipment | Infrastructure Developers and Operators | 16.6 | Underperforming | -9.2 | 3 | 0 / 1 / 0 / 2 |
+| 132 | Miscellaneous | Aerospace and Defence | 16.4 | Underperforming | -7.5 | 29 | 5 / 3 / 4 / 16 |
+| 133 | Consumer Electronics | Consumer Durables | 16.2 | Underperforming | -39.7 | 12 | 0 / 5 / 2 / 5 |
+| 134 | Glass and Glass Products | Glass and Glass Products | 16.1 | Underperforming | -23.9 | 5 | 0 / 1 / 2 / 2 |
+| 135 | Packaging FMCG and Consumers | Packaging | 16.0 | Underperforming | -41.1 | 6 | 1 / 0 / 0 / 5 |
+| 136 | Capital Goods Engineering Heavy | Capital Goods Electrical Equipment | 15.8 | Underperforming | -6.0 | 14 | 2 / 2 / 1 / 9 |
+| 137 | Gas Distribution | Gas Distribution | 15.8 | Underperforming | -31.4 | 8 | 2 / 0 / 1 / 5 |
+| 138 | Conglomerate Backed NBFC | Finance | 15.7 | Underperforming | -44.1 | 9 | 1 / 1 / 2 / 5 |
+| 139 | Marine Port and Services | Marine Port and Services | 15.6 | Underperforming | -70.8 | 3 | 0 / 0 / 1 / 2 |
+| 140 | Platform Education | Education | 15.1 | Underperforming | -19.9 | 3 | 1 / 0 / 0 / 2 |
+| 141 | Diamond Gems and Jewellery | Diamond Gems and Jewellery | 15.1 | Underperforming | -15.6 | 26 | 5 / 1 / 0 / 20 |
+| 142 | Pre Engineering Buildings | Construction | 14.8 | Underperforming | -12.0 | 4 | 0 / 1 / 1 / 2 |
+| 143 | Industrial Gas | Chemicals | 14.7 | Underperforming | -38.0 | 4 | 0 / 0 / 1 / 3 |
+| 144 | Plywood Boards and Laminates | Plywood Boards and Laminates | 14.6 | Underperforming | -19.4 | 5 | 0 / 2 / 1 / 2 |
+| 145 | Insurance Proxy | E Commerce and App based Aggregator | 14.4 | Underperforming | +6.4 | 2 | 0 / 1 / 0 / 1 |
+| 146 | FMCG Foods | FMCG | 14.2 | Underperforming | -37.1 | 6 | 2 / 0 / 0 / 4 |
+| 147 | Cigarettes and Tobacco Products | FMCG | 14.0 | Underperforming | -21.5 | 3 | 1 / 0 / 0 / 2 |
+| 148 | Metals | Cables | 13.9 | Underperforming | -12.0 | 3 | 0 / 0 / 1 / 2 |
+| 149 | Paper | Paper | 13.8 | Underperforming | +1.8 | 9 | 1 / 0 / 0 / 8 |
+| 150 | Domestic Appliances | Consumer Durables | 13.8 | Underperforming | -3.8 | 6 | 1 / 1 / 0 / 4 |
+| 151 | Capital Goods Engineering General | Capital Goods Electrical Equipment | 13.4 | Underperforming | +8.8 | 3 | 0 / 1 / 0 / 2 |
+| 152 | Auto Gears | Auto Ancillaries | 13.3 | Underperforming | -12.0 | 7 | 0 / 0 / 2 / 5 |
+| 153 | Amusement Parks | Entertainment | 13.3 | Underperforming | -2.6 | 2 | 0 / 0 / 0 / 2 |
+| 154 | Capital Goods Electric General | Capital Goods Electrical Equipment | 13.3 | Underperforming | -3.8 | 18 | 0 / 3 / 2 / 13 |
+| 155 | Inorganic Chemicals Caustic Soda and Soda Ash | Chemicals | 13.1 | Underperforming | -35.0 | 5 | 1 / 0 / 0 / 4 |
+| 156 | Diversified | Alcoholic Beverages | 12.8 | Underperforming | -12.4 | 13 | 1 / 1 / 1 / 10 |
+| 157 | Steel Tubes and Pipes | Capital Goods Non Electrical Equipment | 12.6 | Underperforming | -7.3 | 14 | 1 / 5 / 0 / 8 |
+| 158 | Finance AMC | Finance | 12.5 | Underperforming | -28.6 | 7 | 1 / 2 / 0 / 4 |
+| 159 | Rubber Processing and Rubber Products | Chemicals | 12.4 | Underperforming | -10.2 | 4 | 0 / 1 / 0 / 3 |
+| 160 | Newspaper | Media Print and Television and Radio | 12.0 | Underperforming | +2.8 | 3 | 0 / 1 / 1 / 1 |
+| 161 | Textiles Composite Mills | Diversified | 12.0 | Underperforming | -6.2 | 2 | 0 / 0 / 0 / 2 |
+| 162 | Steel Products | Steel | 11.4 | Underperforming | -25.8 | 15 | 1 / 0 / 3 / 11 |
+| 163 | Oil Exploration and Allied Services | Crude Oil and Natural Gas | 11.3 | Underperforming | -44.4 | 3 | 0 / 0 / 1 / 2 |
+| 164 | Telecom Services | Telecom Equipment and Infra Services | 11.2 | Underperforming | -21.8 | 11 | 0 / 0 / 3 / 7 |
+| 165 | Auto Two and Three Wheeler Parts | Auto Ancillaries | 11.2 | Underperforming | -46.1 | 2 | 0 / 1 / 0 / 1 |
+| 166 | FMCG Chocolate | FMCG | 11.1 | Underperforming | -6.1 | 2 | 0 / 0 / 0 / 2 |
+| 167 | Textiles Processing and Texturising | Textiles | 11.1 | Underperforming | -40.4 | 3 | 0 / 1 / 0 / 2 |
+| 168 | Oil Drilling and Exploration | Crude Oil and Natural Gas | 11.0 | Underperforming | -13.8 | 8 | 0 / 0 / 1 / 7 |
+| 169 | Dyes and Pigments | Chemicals | 11.0 | Underperforming | -24.5 | 9 | 1 / 0 / 0 / 8 |
+| 170 | Footwear | Leather | 10.9 | Underperforming | +8.7 | 5 | 0 / 1 / 0 / 4 |
+| 171 | DI Pipes and Saw Pipes | Capital Goods Non Electrical Equipment | 10.8 | Underperforming | +1.5 | 4 | 0 / 1 / 0 / 3 |
+| 172 | Petrochemicals Polymers | Chemicals | 10.8 | Underperforming | -11.8 | 7 | 1 / 0 / 0 / 6 |
+| 173 | Auto Transmission | Auto Ancillaries | 10.7 | Underperforming | -14.0 | 2 | 0 / 0 / 0 / 2 |
+| 174 | Refrigeration | Engineering | 10.6 | Underperforming | +0.4 | 2 | 0 / 1 / 0 / 1 |
+| 175 | Construction Civil and Turnkey | Construction | 10.5 | Underperforming | -19.9 | 15 | 0 / 0 / 4 / 10 |
+| 176 | Entertainment and Media | E Commerce and App based Aggregator | 10.5 | Underperforming | -30.7 | 13 | 1 / 0 / 1 / 11 |
+| 177 | Infra Construction and Contracting | Infrastructure Developers and Operators | 10.2 | Underperforming | -14.6 | 14 | 2 / 1 / 0 / 11 |
+| 178 | Mining and Minerals Iron Ore | Mining and Mineral Products | 10.1 | Underperforming | -7.3 | 6 | 1 / 0 / 0 / 5 |
+| 179 | Shipbuilding and Repairs | Aerospace and Defence | 10.0 | Underperforming | -4.3 | 4 | 0 / 0 / 0 / 4 |
+| 180 | Carbon Black | Chemicals | 9.9 | Underperforming | +4.9 | 3 | 0 / 1 / 0 / 2 |
+| 181 | Realty CoWorking | Co Working | 9.7 | Underperforming | -38.2 | 5 | 0 / 1 / 0 / 4 |
+| 182 | Cables Power | Cables | 9.7 | Underperforming | -0.1 | 9 | 1 / 1 / 0 / 7 |
+| 183 | Quick Service Restaurant | Hotels and Restaurants | 9.4 | Underperforming | -10.5 | 7 | 0 / 0 / 1 / 6 |
+| 184 | Engineering Turnkey Services | Infrastructure Developers and Operators | 9.4 | Underperforming | +2.3 | 6 | 0 / 1 / 1 / 4 |
+| 185 | Finance PSU Lending | Finance | 9.3 | Underperforming | -45.5 | 6 | 0 / 0 / 1 / 4 |
+| 186 | Logistics Warehousing and Supply Chain | Logistics | 9.2 | Underperforming | -29.7 | 8 | 0 / 0 / 2 / 6 |
+| 187 | Finance Capital Markets | Finance | 9.1 | Underperforming | -25.9 | 6 | 0 / 0 / 1 / 5 |
+| 188 | Textiles Manmade PFY and PSF | Textiles | 9.0 | Underperforming | -14.5 | 4 | 0 / 0 / 1 / 3 |
+| 189 | Alcoholic Beverages | Alcoholic Beverages | 8.9 | Underperforming | -33.7 | 15 | 1 / 0 / 2 / 12 |
+| 190 | Textiles General | Textiles | 8.6 | Underperforming | -50.2 | 3 | 0 / 0 / 1 / 2 |
+| 191 | Capital Goods Transformers | Capital Goods Electrical Equipment | 8.6 | Underperforming | -7.8 | 13 | 1 / 0 / 1 / 11 |
+| 192 | Petrochemicals Others | Petrochemicals | 8.5 | Underperforming | -5.8 | 3 | 0 / 0 / 1 / 2 |
+| 193 | Infra Power Generation and Distribution | Infrastructure Developers and Operators | 8.1 | Underperforming | -16.9 | 3 | 0 / 0 / 0 / 3 |
+| 194 | Mining and Minerals | Ferro Alloys | 8.1 | Underperforming | -0.7 | 13 | 0 / 1 / 1 / 11 |
+| 195 | Steel | Steel | 7.7 | Underperforming | -5.5 | 12 | 1 / 0 / 2 / 9 |
+| 196 | IT Product Companies | IT Software | 7.6 | Underperforming | -0.6 | 10 | 0 / 1 / 0 / 9 |
+| 197 | IT Networking Equipment | IT Hardware | 7.6 | Underperforming | -11.0 | 2 | 0 / 0 / 0 / 2 |
+| 198 | Pesticides and Agrochemicals | Agro Chemicals | 7.5 | Underperforming | +1.1 | 21 | 1 / 2 / 0 / 18 |
+| 199 | IT Enabled Services and BPO | IT Software | 7.4 | Underperforming | -1.4 | 7 | 1 / 0 / 0 / 5 |
+| 200 | Power Generation and Distribution | Power Generation and Distribution | 7.2 | Underperforming | -14.4 | 21 | 0 / 2 / 1 / 18 |
+
+_Showing 200 of 251 rows; raise `limit` for more._
+
+RS Scores range from 0 to 100. Higher scores indicate stronger trends. Outperforming starts at 70. Underperforming is 30 or below. Between those levels, Accumulating means the score came from below and Consolidating means it came from above. 1M change is in score points.
+Out / Acc / Con / Under = member companies in each status.
+Pass `name` to see one industry's companies. Page: https://www.stockscans.in/market-scans
